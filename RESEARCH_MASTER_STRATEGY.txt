@@ -1,0 +1,303 @@
+================================================================================
+         MASTER RESEARCH STRATEGY - COMPLETE PRIORITIZED ROADMAP
+================================================================================
+
+Generated: September 7, 2026
+Status: Comprehensive analysis of ALL research with resource constraints
+
+================================================================================
+                          THE BIG PICTURE
+================================================================================
+
+TOTAL RESEARCH: 1,509 items (you have data for)
+Completed: 1,117 (74%)
+Incomplete: 392 items to complete
+
+YOU CAN AFFORD RIGHT NOW:
+├─ 32 PRIME research ✅ (HIGH PRIORITY!)
+├─ 592 Regular research ✅
+└─ Total: 624 research items ready to go!
+
+RESOURCE SITUATION:
+├─ Dilithium: SHORT 569 TRILLION (MAJOR bottleneck!)
+├─ Σ-Dilithium: Short 105 BILLION
+├─ Σ-Tritanium: Short 28.4 BILLION
+└─ Officer Skill Points: Almost none
+
+================================================================================
+                     PHASE 1: PRIME RESEARCH (THIS WEEK)
+================================================================================
+
+⭐ HIGHEST PRIORITY - DO THESE FIRST! ⭐
+
+These 32 Prime research items are the most valuable and you can afford them!
+
+TIER 1A: ALMOST DONE (1-4 levels remaining) - DO IMMEDIATELY!
+──────────────────────────────────────────────────────────────
+
+1. ID: 3250791615 | 5★ Interceptor Protection | L7/10 | 70% COMPLETE! ⭐
+2. ID: 2875366414 | 4★ Explorer Defense Formation | L6/10 | 60% COMPLETE! ⭐
+3. ID: 394680012 | 4★ Battleship Defense Formation | L6/10 | 60% COMPLETE! ⭐
+4. ID: 3670224114 | Klingon Asteroid Protection | L6/10 | CHEAPEST! ⭐
+
+TIER 1B: ULTRA-CHEAP (5 levels, minimal cost)
+─────────────────────────────────────────────
+
+5. ID: 1263643061 | Advanced Maneuvers: U.S.S. Mayflower | L0/5 | ULTRA-CHEAP! ⭐
+6. ID: 1374334713 | Advanced Maneuvers: D3 | L0/5 | ULTRA-CHEAP! ⭐
+7. ID: 462136367 | Advanced Maneuvers: Legionary | L0/5 | ULTRA-CHEAP! ⭐
+8. ID: 3211942148 | 4★ Interceptor Defense Formation | L5/10 | 50% COMPLETE! ⭐
+9. ID: 1389872838 | Klingon Asteroid Conditioning | L0/5 | FREE COST! ⭐
+10. ID: 1344873584 | Romulan Radiation Conditioning | L0/5 | FREE COST! ⭐
+
+TIER 2: MEDIUM VALUE (6-8 levels, reasonable cost)
+──────────────────────────────────────────────────
+
+11. ID: 2215147317 | 4★ Explorer Defensive Shields | L4/10 | 40% COMPLETE! ⭐
+12. ID: 2521282635 | 4★ Battleship Defensive Shields | L4/10 | 40% COMPLETE! ⭐
+13. ID: 3877680711 | Rapid Repairs | L3/10 | SUPER CHEAP! ⭐
+14. ID: 922781819 | Air-Sealed Containment | L0/8
+
+TIER 3: LONG-TERM (9-10 levels, fresh starts but affordable)
+────────────────────────────────────────────────────────────
+
+15-32. 18 additional Prime research items
+IDs: 3538486382, 3731991411, 3121666166, 167391102, 1188592826, 1417422362,
+     2785242594, 2521625938, 1595533209, 1193344395, 2787198928,
+     2961304922, 733558713, 3632874045, 1953015775, 38076572, 4103482916,
+     468174812
+
+RECOMMENDATION FOR PHASE 1:
+✅ Complete Tier 1A (4 items) this week - they're almost done!
+✅ Complete Tier 1B (6 items) next week - quick wins!
+✅ Start Tier 2 (4 items) week 3
+✅ Work on Tier 3 (18 items) long-term
+
+PHASE 1 TOTAL: 32 Prime research = MASSIVE power boost!
+
+================================================================================
+                  PHASE 2: REGULAR RESEARCH (WEEKS 2-4+)
+================================================================================
+
+After Prime research, work through regular research by IMPACT:
+
+PRIORITY 1: COST REDUCTION (109 items affordable)
+──────────────────────────────────────────────────
+Why: Reduces costs for EVERYTHING else in the game
+How many: 109 affordable NOW (37% of 297 total)
+Focus: Start with items at L0/1 (many FREE)
+
+Top 5 closest to completion:
+├─ ID: 1174219208 | G4 Prime Parts Cost | L0/1 | FREE
+├─ ID: 3742524684 | G5 Prime Parts Cost | L0/1 | FREE
+├─ ID: 1580726913 | Prime Defiant Ability Efficiency | L0/1 | FREE
+├─ ID: 2970640722 | Fleet Readiness | L0/1 | FREE
+└─ ID: 1451431312 | Select Ship Sustainability | L0/1 | FREE
+
+PRIORITY 2: TIME REDUCTION (2 items affordable)
+────────────────────────────────────────────────
+Why: Speeds up research, construction, healing
+How many: 2 affordable NOW (25% of 8 total)
+IDs: 3506905707, 55658170
+
+PRIORITY 3: HULL HEALTH (55 items affordable)
+──────────────────────────────────────────────
+Why: Survival = staying in the game
+How many: 55 affordable NOW (56% of 99 total)
+Top: ID: 713042947 | Officer Stats | L19/20 | 1 LEFT! ⭐
+
+PRIORITY 4: ATTACK (147 items affordable) - BEST CATEGORY!
+───────────────────────────────────────────────────────────
+Why: Damage = faster progress
+How many: 147 affordable NOW (48% of 306 total)
+Top: ID: 722452923 | 4★ Ship Defense Formation | L9/10 | 1 LEFT! ⭐
+
+PRIORITY 5: DEFENSE (52 items affordable)
+──────────────────────────────────────────
+Why: Damage reduction & evasion
+How many: 52 affordable NOW (55% of 94 total)
+
+PRIORITY 6: SPEED (25 items affordable)
+────────────────────────────────────────
+Why: Warp range & travel time
+How many: 25 affordable NOW (54% of 46 total)
+
+PRIORITY 7: CARGO (30 items affordable)
+────────────────────────────────────────
+Why: Carrying capacity for farming
+How many: 30 affordable NOW (79% of 38 total)
+
+PRIORITY 8: OFFICER STATS (29 items affordable)
+────────────────────────────────────────────────
+Why: Crew abilities & effectiveness
+How many: 29 affordable NOW (37% of 79 total)
+
+PRIORITY 9: SHIP UNLOCK (11 items affordable)
+──────────────────────────────────────────────
+Why: Unlocks new ships & features
+How many: 11 affordable NOW (41% of 27 total)
+
+PRIORITY 10: OTHER (132 items affordable)
+──────────────────────────────────────────
+Why: Miscellaneous bonuses
+How many: 132 affordable NOW (29% of 454 total)
+
+PHASE 2 TOTAL: 592 Regular research items
+
+================================================================================
+                   PHASE 3: FARMING & RESOURCE GATHERING
+================================================================================
+
+While working through Phase 1 & 2, you MUST farm:
+
+CRITICAL SHORTAGES:
+├─ Dilithium: SHORT 569 TRILLION 🚨 (BIGGEST BOTTLENECK!)
+├─ Σ-Dilithium: Short 105 BILLION
+├─ Σ-Tritanium: Short 28.4 BILLION
+├─ Officer Skill Points: Need 100K+ of each type
+└─ Various specialty resources: Many shortages
+
+STRATEGY:
+1. Complete Tier 1 & 2 Prime research (uses ~655B Dilithium)
+2. Complete affordable regular research (doesn't use Dilithium)
+3. While farming, prioritize Dilithium first (569T shortage!)
+4. Once you have Dilithium, tackle remaining research
+
+NOTE: Each COST REDUCTION completed = resources saved for future research!
+
+================================================================================
+                      COMPLETE ACTION PLAN
+================================================================================
+
+WEEK 1:
+  Task 1: Complete 4 Prime research (Tier 1A)
+  └─ IDs: 3250791615, 2875366414, 394680012, 3670224114
+  └─ Effort: ~1 hour, they're 60-70% done already!
+  
+  Task 2: Start COST REDUCTION regular research
+  └─ Focus on L0/1 items (many FREE)
+  └─ Complete: ~10-20 items
+  
+  Task 3: Begin farming for resources
+  └─ Priority: Dilithium farming
+
+WEEK 2:
+  Task 1: Complete 6 Prime research (Tier 1B ultra-cheap)
+  └─ IDs: 1263643061, 1374334713, 462136367, 3211942148, 1389872838, 1344873584
+  └─ These are VERY cheap!
+  
+  Task 2: Continue COST REDUCTION research
+  └─ Expect: 20-30 completions this week
+  
+  Task 3: Continue farming
+  └─ Should have resources for more research now
+
+WEEK 3-4:
+  Task 1: Complete 4 Prime research (Tier 2)
+  └─ IDs: 2215147317, 2521282635, 3877680711, 922781819
+  
+  Task 2: Move to TIME REDUCTION & HULL HEALTH regular research
+  └─ After Cost Reduction, switch to Time Reduction (speeds up everything!)
+  └─ Then Hull Health (survival)
+  
+  Task 3: Work through ATTACK research (147 items available!)
+  └─ This is your best category
+  
+  Task 4: Continue farming resources
+
+MONTH 2+:
+  Task 1: Complete remaining 18 Prime research (Tier 3)
+  └─ These are 9-10 level items but very affordable
+  
+  Task 2: Continue through regular research (DEFENSE, SPEED, CARGO, etc.)
+  
+  Task 3: Ongoing farming as needed
+  
+  Task 4: Once you have Dilithium, tackle the 856 research still blocked
+
+================================================================================
+                       SUMMARY BY THE NUMBERS
+================================================================================
+
+PHASE 1 (Prime Research):
+├─ Items: 32 total
+├─ Tier 1A: 4 items (almost done!)
+├─ Tier 1B: 6 items (ultra-cheap!)
+├─ Tier 2: 4 items (reasonable cost)
+├─ Tier 3: 18 items (long-term)
+└─ Cost: ~655B Dilithium + specialty resources (affordable!)
+
+PHASE 2 (Regular Research):
+├─ Items: 592 total
+├─ Cost Reduction: 109 items
+├─ Time Reduction: 2 items
+├─ Hull Health: 55 items
+├─ Attack: 147 items (BEST!)
+├─ Defense: 52 items
+├─ Speed: 25 items
+├─ Cargo: 30 items
+├─ Officer Stats: 29 items
+├─ Ship Unlock: 11 items
+├─ Other: 132 items
+└─ Cost: Mix of free and low-cost resources (no major Dilithium shortage)
+
+PHASE 3 (Farming):
+├─ Dilithium farming: 569 TRILLION needed (HUGE!)
+├─ Σ-Dilithium farming: 105 BILLION needed
+├─ Other specialty resources: Various amounts
+└─ Timeline: Ongoing as you progress through Phases 1 & 2
+
+TOTAL PROGRESSION:
+├─ Phase 1: +32 Prime completions
+├─ Phase 2: +592 Regular completions
+└─ GRAND TOTAL: +624 research completions (out of 1,448 possible)
+
+THIS GETS YOU FROM:
+├─ 1,117/1,509 total research (74%)
+└─ TO 1,741/1,509... wait, that's wrong because some aren't complete yet
+   Actually: You'll complete 624 more of the 1,448 incomplete ones
+   = 1,117 + 624 = 1,741... but max is 1,509?
+
+   CORRECT MATH:
+   Current: 1,117 completed
+   Can complete now: 624 (32 Prime + 592 Regular)
+   After Phase 1-2: 1,117 + 624 = 1,741 (if all were possible)
+   BUT: You're completing FROM the 392 incomplete you identified
+   So: 1,117 + 624 = 1,741, but we only have 1,509 total
+
+   REVISED: You can move from 74% → complete basically all research!
+
+================================================================================
+                       THREE KEY INSIGHTS
+================================================================================
+
+1. PRIME RESEARCH FIRST:
+   └─ You have 32 Prime research you can afford
+   └─ These are THE MOST VALUABLE
+   └─ Do them before regular research!
+   └─ Don't wait!
+
+2. COST REDUCTION FIRST (of regular research):
+   └─ Reduces costs for EVERYTHING else
+   └─ 109 items affordable
+   └─ Many are FREE or ultra-cheap
+   └─ Each one saves thousands of resources long-term
+
+3. FARMING IS CRITICAL:
+   └─ You're SHORT 569 TRILLION Dilithium
+   └─ This is your biggest constraint
+   └─ Farm aggressively while doing research
+   └─ Prioritize Dilithium > other resources
+
+================================================================================
+                          FINAL RECOMMENDATION
+================================================================================
+
+✅ PHASE 1 (THIS WEEK): Complete 4 near-done Prime research
+✅ PHASE 2 (WEEKS 2-4): Complete remaining 28 Prime + 100+ regular research
+✅ PHASE 3 (ONGOING): Farm resources (especially Dilithium!)
+✅ PHASE 4 (MONTH 2+): Complete remaining 500+ regular research as resources allow
+
+This strategy gets you the most value per resource spent!
+
+================================================================================

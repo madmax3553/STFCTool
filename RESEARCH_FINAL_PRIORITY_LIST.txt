@@ -1,0 +1,299 @@
+====================================================================================================================================================================================
+RESEARCH COMPLETION PRIORITY - IMPACT-BASED (Cost Reduction → Time Reduction → Hull Health → etc.)
+====================================================================================================================================================================================
+
+Generated: September 7, 2026
+Your Dilithium available: 44,796,146,789,533
+Total completable research: 1,448 items
+Total cost: 42.3 TRILLION Dilithium
+Remaining after all: 2.4 TRILLION Dilithium
+
+====================================================================================================================================================================================
+STRATEGIC PRIORITY ORDER (By Game Impact)
+====================================================================================================================================================================================
+
+
+PRIORITY #1: COST REDUCTION
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Total items: 297 (💎 19 Prime, ◯ 278 Regular)
+  Total cost: 4,009,698,746,000 Dilithium
+  Strategic importance: HIGH - Cost Reduction research is most valuable for account progression
+
+  ╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+  ║ TOP 10 CLOSEST TO COMPLETION (DO THESE FIRST)                                                                        ║
+  ╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+   1. ◯  ID:     41056752 | Prime Materials Extractor                          | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   2. ◯  ID:   4237660065 | Galaxy Plundering                                  | L 4/ 5 | Cost: FREE         ⭐ NEXT!
+   3. ◯  ID:   2329726922 | Explorer Emergency Protocol                        | L 4/ 5 | Cost: FREE         ⭐ NEXT!
+   4. ◯  ID:   3785244918 | Battleship Assembly Line                           | L 4/ 5 | Cost: FREE         ⭐ NEXT!
+   5. ◯  ID:   3242720126 | Prime Mining Rate                                  | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   6. ◯  ID:   3729076530 | Prime Explorer Isolytic Damage                     | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   7. ◯  ID:   2976050436 | Prime Mirror Research Efficiency                   | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   8. ◯  ID:    359471113 | Ω District 56 Efficiency                           | L 9/10 | Cost: FREE         ⭐ NEXT!
+   9. ◯  ID:    303146712 | Prime Shearing Boost                               | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+  10. ◯  ID:   2987032964 | G3 Innovative Engineering                          | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+  ... and 287 more research items in this category
+
+
+PRIORITY #2: TIME REDUCTION
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Total items: 8 (💎 0 Prime, ◯ 8 Regular)
+  Total cost: 262,140,000 Dilithium
+  Strategic importance: HIGH - Time Reduction research is most valuable for account progression
+
+  ╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+  ║ TOP 10 CLOSEST TO COMPLETION (DO THESE FIRST)                                                                        ║
+  ╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+   1. ◯  ID:   3360942732 | Prime Construction Speed                           | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   2. ◯  ID:   2106479202 | Deadly Station Reload                              | L 0/ 2 | Cost: FREE        
+   3. ◯  ID:   1602267693 | Construction Speed Boost                           | L 0/ 6 | Cost: FREE        
+   4. ◯  ID:   3506905707 | Rapid Fabrication                                  | L 1/10 | Cost: FREE        
+   5. ◯  ID:     55658170 | Romulan Stealth Technology                         | L 0/10 | Cost:       1,340,000
+   6. ◯  ID:   3601947926 | Stealth of Kor                                     | L 0/10 | Cost:     260,800,000
+   7. ◯  ID:   3294035407 | Geordi Visor                                       | L 0/12 | Cost: FREE        
+   8. ◯  ID:    688104801 | Automated Construction                             | L 2/15 | Cost: FREE        
+
+
+PRIORITY #3: HULL HEALTH
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Total items: 99 (💎 8 Prime, ◯ 91 Regular)
+  Total cost: 179,459,630,000 Dilithium
+  Strategic importance: HIGH - Hull Health research is most valuable for account progression
+
+  ╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+  ║ TOP 10 CLOSEST TO COMPLETION (DO THESE FIRST)                                                                        ║
+  ╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+   1. ◯  ID:   1630741027 | Polarized Hull                                     | L14/15 | Cost: FREE         ⭐ NEXT!
+   2. ◯  ID:    713042947 | Officer Stats                                      | L19/20 | Cost: FREE         ⭐ NEXT!
+   3. ◯  ID:    277835639 | Interceptor Emergency Protocol                     | L 4/ 5 | Cost: FREE         ⭐ NEXT!
+   4. ◯  ID:     54750225 | Prime Hull Breach Resilience                       | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   5. ◯  ID:   1446324664 | Prime Wave Defense Central Entity HHP Increase     | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   6. ◯  ID:   1018263855 | Prime Enhanced Shield Buffers                      | L 0/ 1 | Cost:      33,400,000 ⭐ NEXT!
+   7. ◯  ID:    322060996 | Prime Ablative Armor Plating                       | L 0/ 1 | Cost:      33,400,000 ⭐ NEXT!
+   8. ◯  ID:    436991862 | Prime Hardened Shield Phasing                      | L 0/ 1 | Cost:  66,500,000,000 ⭐ NEXT!
+   9. ◯  ID:    482141065 | Prime Hull Citadel                                 | L 0/ 1 | Cost:  66,500,000,000 ⭐ NEXT!
+  10. ◯  ID:   3958561515 | Defensive Repair Stance                            | L 3/ 5 | Cost: FREE        
+  ... and 89 more research items in this category
+
+
+PRIORITY #4: ATTACK
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Total items: 306 (💎 24 Prime, ◯ 282 Regular)
+  Total cost: 19,918,569,072,725 Dilithium
+  Strategic importance: HIGH - Attack research is most valuable for account progression
+
+  ╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+  ║ TOP 10 CLOSEST TO COMPLETION (DO THESE FIRST)                                                                        ║
+  ╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+   1. ◯  ID:    683951274 | Plasma Blasts                                      | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   2. ◯  ID:   4214494393 | Titan's Wane                                       | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   3. ◯  ID:   3962722959 | Chroniton Sample                                   | L11/12 | Cost: FREE         ⭐ NEXT!
+   4. ◯  ID:   4035729713 | Prime Borg Cube Isolytic Damage                    | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   5. ◯  ID:   2908334421 | Prime Battleship Isolytic Damage                   | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   6. ◯  ID:    205212186 | Prime Interceptor Isolytic Damage                  | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   7. ◯  ID:   1716314781 | Prime Isolytic Damage                              | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   8. ◯  ID:   1910850297 | Premium Isolytic Damage                            | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   9. ◯  ID:   2838424936 | Ω Faction Warfare Isolytic Damage                  | L 9/10 | Cost: FREE         ⭐ NEXT!
+  10. ◯  ID:   2587994517 | Ω Advanced Warfare                                 | L 9/10 | Cost: FREE         ⭐ NEXT!
+  ... and 296 more research items in this category
+
+
+PRIORITY #5: DEFENSE
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Total items: 94 (💎 9 Prime, ◯ 85 Regular)
+  Total cost: 605,537,281,750 Dilithium
+  Strategic importance: HIGH - Defense research is most valuable for account progression
+
+  ╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+  ║ TOP 10 CLOSEST TO COMPLETION (DO THESE FIRST)                                                                        ║
+  ╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+   1. ◯  ID:   1852208276 | Isolytic Defense Boost                             | L 0/ 1 | Cost:          65,875 ⭐ NEXT!
+   2. ◯  ID:   3281870661 | Lower Decks Spirit                                 | L 0/ 1 | Cost:       1,660,000 ⭐ NEXT!
+   3. ◯  ID:   3527848589 | Prime Critical Evasion                             | L 0/ 1 | Cost:      27,850,000 ⭐ NEXT!
+   4. ◯  ID:   3138317717 | Ω Faction Warfare Isolytic Defense                 | L 8/10 | Cost: FREE        
+   5. ◯  ID:   3562484529 | Isolytic Defense Protocol                          | L 8/10 | Cost: FREE        
+   6. ◯  ID:   1702071531 | Operation Yoyodyne                                 | L 0/ 3 | Cost: FREE        
+   7. ◯  ID:   2462026539 | Flanking Maneuver                                  | L 7/10 | Cost:      49,650,000
+   8. ◯  ID:    192806270 | Bajoran Inspiration                                | L 1/ 5 | Cost:          33,075
+   9. ◯  ID:    753025502 | Seeing Through                                     | L 6/10 | Cost:      49,650,000
+  10. ◯  ID:    353134773 | Operation Ephemeris                                | L 0/ 5 | Cost: FREE        
+  ... and 84 more research items in this category
+
+
+PRIORITY #6: SPEED
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Total items: 46 (💎 1 Prime, ◯ 45 Regular)
+  Total cost: 192,238,750,000 Dilithium
+  Strategic importance: HIGH - Speed research is most valuable for account progression
+
+  ╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+  ║ TOP 10 CLOSEST TO COMPLETION (DO THESE FIRST)                                                                        ║
+  ╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+   1. ◯  ID:    270780019 | Prime Maximum Warp                                 | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   2. ◯  ID:   2077375366 | Tactical Retreat                                   | L12/13 | Cost: FREE         ⭐ NEXT!
+   3. ◯  ID:   3924673447 | Take us Out                                        | L14/15 | Cost: FREE         ⭐ NEXT!
+   4. ◯  ID:   1964943769 | Vi'dar Talios Warp Range                           | L10/11 | Cost: FREE         ⭐ NEXT!
+   5. ◯  ID:   3873396935 | Horizon Velocity                                   | L12/13 | Cost: FREE         ⭐ NEXT!
+   6. ◯  ID:   1966526949 | Anti-Matter Recycler                               | L14/15 | Cost: FREE         ⭐ NEXT!
+   7. ◯  ID:    209111553 | Dauntless Jump Drive                               | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   8. ◯  ID:    697768552 | Prime Junking Speed                                | L 0/ 1 | Cost:     100,000,000 ⭐ NEXT!
+   9. ◯  ID:   1873364237 | Dragonbreath Smithing                              | L13/15 | Cost: FREE        
+  10. ◯  ID:   1876018147 | Prime Discovery Warp Range                         | L 3/ 5 | Cost: FREE        
+  ... and 36 more research items in this category
+
+
+PRIORITY #7: CARGO
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Total items: 38 (💎 0 Prime, ◯ 38 Regular)
+  Total cost: 625,903,000,000 Dilithium
+  Strategic importance: HIGH - Cargo research is most valuable for account progression
+
+  ╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+  ║ TOP 10 CLOSEST TO COMPLETION (DO THESE FIRST)                                                                        ║
+  ╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+   1. ◯  ID:   1017193113 | It is Logical                                      | L14/15 | Cost: FREE         ⭐ NEXT!
+   2. ◯  ID:   4180762817 | Protection is Optimization                         | L14/15 | Cost: FREE         ⭐ NEXT!
+   3. ◯  ID:   1371959770 | Relativity Cargo Capacity                          | L 9/10 | Cost: FREE         ⭐ NEXT!
+   4. ◯  ID:   3334225187 | Prioritized Cargo                                  | L 9/10 | Cost:  53,824,000,000 ⭐ NEXT!
+   5. ◯  ID:   1760845433 | Prosperity II: Vaults                              | L 1/ 3 | Cost:      10,800,000
+   6. ◯  ID:   1790566374 | Prosperity II: Generators                          | L 1/ 3 | Cost:      10,800,000
+   7. ◯  ID:    483119046 | Prosperity II: Warehouses                          | L 1/ 3 | Cost:      10,800,000
+   8. ◯  ID:   4057595411 | Prosperity III: Vaults                             | L 0/ 3 | Cost:      35,400,000
+   9. ◯  ID:   1787581256 | Prosperity III: Generators                         | L 0/ 3 | Cost:      35,400,000
+  10. ◯  ID:    734635594 | Prosperity III: Warehouses                         | L 0/ 3 | Cost:      35,400,000
+  ... and 28 more research items in this category
+
+
+PRIORITY #8: OFFICER STATS
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Total items: 79 (💎 4 Prime, ◯ 75 Regular)
+  Total cost: 82,675,739,000 Dilithium
+  Strategic importance: HIGH - Officer Stats research is most valuable for account progression
+
+  ╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+  ║ TOP 10 CLOSEST TO COMPLETION (DO THESE FIRST)                                                                        ║
+  ╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+   1. ◯  ID:   3689769184 | Armory Defenses                                    | L19/20 | Cost: FREE         ⭐ NEXT!
+   2. ◯  ID:    193249269 | Polaron Scan                                       | L 4/ 5 | Cost: FREE         ⭐ NEXT!
+   3. ◯  ID:   1347112611 | Guerilla (VINDICATOR)                              | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   4. ◯  ID:   2153271326 | Prime Apex Hunter                                  | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   5. ◯  ID:   2603008039 | G5+ FKR PvE Mitigation                             | L 4/ 5 | Cost: FREE         ⭐ NEXT!
+   6. ◯  ID:   3506579518 | Prime Alliance Reputation                          | L 0/ 1 | Cost:      33,400,000 ⭐ NEXT!
+   7. ◯  ID:   4117159663 | Prime Critical Hit Reduction                       | L 1/ 2 | Cost:      50,000,000 ⭐ NEXT!
+   8. ◯  ID:    617068421 | Prime FKR Elite Recruit                            | L 0/ 1 | Cost:     111,000,000 ⭐ NEXT!
+   9. ◯  ID:   4226632393 | Territory Mitigation                               | L 9/10 | Cost:  45,414,000,000 ⭐ NEXT!
+  10. ◯  ID:   1840875942 | Prime Apex Barrier                                 | L 0/ 2 | Cost: FREE        
+  ... and 69 more research items in this category
+
+
+PRIORITY #9: SHIP UNLOCK
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Total items: 27 (💎 1 Prime, ◯ 26 Regular)
+  Total cost: 852,200,000 Dilithium
+  Strategic importance: HIGH - Ship Unlock research is most valuable for account progression
+
+  ╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+  ║ TOP 10 CLOSEST TO COMPLETION (DO THESE FIRST)                                                                        ║
+  ╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+   1. 💎 ID:   1484952453 | Margins & Veil Superhighways 1                     | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   2. ◯  ID:   3919249057 | Prime Away Team Extension                          | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   3. ◯  ID:   3672015949 | Shuttlecraft Mk. IV Frame                          | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   4. ◯  ID:   2178537973 | Shuttlecraft Mk. V Frame                           | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   5. ◯  ID:   1982369581 | Shuttlecraft Mk. VI Frame                          | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   6. ◯  ID:   3313670904 | Depart For the Planet                              | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   7. ◯  ID:   3040023601 | Terran Insignia Frame                              | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   8. ◯  ID:   2631081489 | Terran Insignia Avatar                             | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   9. ◯  ID:   2220313493 | Terran Legacy                                      | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+  10. ◯  ID:   2670750398 | <color=#fac710>Priority 1:</color> Assignments Unl | L 1/ 2 | Cost: FREE         ⭐ NEXT!
+  ... and 17 more research items in this category
+
+
+PRIORITY #10: OTHER
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Total items: 454 (💎 9 Prime, ◯ 445 Regular)
+  Total cost: 16,773,084,986,202 Dilithium
+  Strategic importance: HIGH - Other research is most valuable for account progression
+
+  ╔═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+  ║ TOP 10 CLOSEST TO COMPLETION (DO THESE FIRST)                                                                        ║
+  ╚═══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+
+   1. ◯  ID:   3842402140 | TOS Refit (U.S.S. ENTERPRISE-A)                    | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   2. ◯  ID:   2825660406 | D7 Class (HEGH'TA)                                 | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   3. ◯  ID:    376863679 | TOS Bird of Prey (TRIBUNE)                         | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   4. ◯  ID:   1257290245 | Fusion Beam                                        | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   5. ◯  ID:   3202720698 | Photon Pulse                                       | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   6. ◯  ID:   1854759881 | Ionic Disruptors                                   | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   7. ◯  ID:   4235270193 | U.S.S. Hydra Mark II (U.S.S. HYDRA)                | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   8. ◯  ID:   1725962253 | B'Chor Mark II (B'CHOR)                            | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+   9. ◯  ID:   3127667941 | Vorta Vor Mark II (VORTA VOR)                      | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+  10. ◯  ID:   2730419731 | BORTAS CLOAKING                                    | L 0/ 1 | Cost: FREE         ⭐ NEXT!
+  ... and 444 more research items in this category
+
+
+====================================================================================================================================================================================
+EXECUTION STRATEGY
+====================================================================================================================================================================================
+
+1. START WITH COST REDUCTION (297 items)
+   └─ This is the MOST VALUABLE category
+   └─ Reduces costs for EVERYTHING else in the game
+   └─ Do all 297 items for massive long-term savings
+
+2. THEN TIME REDUCTION (8 items)
+   └─ Speeds up research, construction, healing, etc.
+   └─ Quick wins - most are 1-2 levels remaining
+
+3. THEN HULL HEALTH (99 items)
+   └─ Critical for survivability in combat
+   └─ 8 are Prime research - prioritize those
+
+4. THEN ATTACK (306 items)
+   └─ Increases damage output to hostiles
+   └─ 24 are Prime - these boost damage significantly
+
+5. THEN DEFENSE (94 items)
+   └─ Reduces incoming damage and increases evasion
+   └─ 9 are Prime
+
+6. THEN SPEED (46 items)
+   └─ Warp range, impulse speed, travel time
+   └─ 1 is Prime
+
+7. THEN CARGO (38 items)
+   └─ Increases carrying capacity
+   └─ No Prime research in this category
+
+8. THEN OFFICER STATS (79 items)
+   └─ Crew abilities and effectiveness
+   └─ 4 are Prime
+
+9. THEN SHIP UNLOCK (27 items)
+   └─ Unlocks new ships and features
+   └─ 1 is Prime
+
+10. FINALLY OTHER (454 items)
+    └─ Miscellaneous bonuses and unlocks
+    └─ 9 are Prime
+
+====================================================================================================================================================================================
+YOU CAN AFFORD EVERYTHING - NO CONSTRAINTS
+====================================================================================================================================================================================
+
+Your budget:    44,796,146,789,533 Dilithium
+Total cost:     42,388,281,545,677 Dilithium
+Surplus:        2,407,865,243,856 Dilithium
+
+This means you should complete research in pure IMPACT order, not worry about costs.
+Your only constraint is TIME, not currency.
+
+====================================================================================================================================================================================

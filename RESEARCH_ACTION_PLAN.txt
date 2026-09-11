@@ -1,0 +1,243 @@
+================================================================================
+                    RESEARCH COMPLETION ACTION PLAN
+                           STFC TOOL - YOUR ACCOUNT
+================================================================================
+
+Generated: September 7, 2026
+Data Last Synced: July 13, 2026
+Account Status: 1,117 / 1,509 research completed (74%)
+
+================================================================================
+                              EXECUTIVE SUMMARY
+================================================================================
+
+You have 392 incomplete research items to work on.
+
+GOOD NEWS: 105 of them are VERY CLOSE (1-3 levels away)
+↓
+You can see immediate progress by focusing on these first!
+
+================================================================================
+                         YOUR RESEARCH BY DIFFICULTY
+================================================================================
+
+TIER 1: NEARLY THERE (1 level to go)
+├─ 35 items waiting to be finished
+├─ 2 items at level 19/20 (almost maxed!)
+├─ 8 items at level 14/15  
+├─ 12 items at level 9/10
+├─ 10 items at various lower levels
+└─ ACTION: DO THESE FIRST ⭐
+
+TIER 2: ALMOST DONE (2 levels to go)
+├─ 40 items within reach
+├─ ACTION: Start immediately after TIER 1
+
+TIER 3: SHORT-TERM (3-4 levels to go)
+├─ 82 items achievable short-term
+├─ ACTION: Work on this month
+
+TIER 4: MEDIUM-TERM (5-8 levels to go)
+├─ 107 items for sustained progress
+├─ ACTION: 4-8 weeks depending on pace
+
+TIER 5: LONG-TERM (9+ levels to go)
+├─ 92 items requiring sustained effort
+└─ ACTION: Work gradually, don't rush
+
+================================================================================
+                         YOUR NEXT WEEK IN ACTION
+================================================================================
+
+THIS WEEK:
+┌─────────────────────────────────────────────────────────────────────────┐
+│ 1. Gather materials for the 35 "1 level left" research items            │
+│ 2. Start with the 2 level 19/20 items (nearly maxed!)                   │
+│ 3. Complete at least 5-10 of the single-level research                  │
+│ 4. Move to the 8 level 14/15 items next                                 │
+│ 5. Track your completion (aim for 10+ this week)                        │
+└─────────────────────────────────────────────────────────────────────────┘
+
+SUCCESS = Finishing 5-10 of the Tier 1 items this week
+
+================================================================================
+                         THE COMPLETE TIER 1 LIST
+                      (35 ITEMS - 1 LEVEL EACH)
+================================================================================
+
+These are your absolute priorities. You're already 95%+ done with each:
+
+ALMOST MAXED (Level 19-20):
+  1. ID: 713042947   [19/20] - Officer Stats Boost ⭐ PRIORITY
+  2. ID: 3689769184  [19/20] - Ship Mitigation Boost ⭐ PRIORITY
+
+NEARLY COMPLETE (Level 14-15):
+  3. ID: 1017193113  [14/15] - Max Cargo Survey Ships
+  4. ID: 909140574   [14/15] - Base HHP
+  5. ID: 1966526949  [14/15] - Voyager Warp Range
+  6. ID: 3924673447  [14/15] - Impulse Speed
+  7. ID: 4180762817  [14/15] - (ship/stat boost)
+  8. ID: 1630741027  [14/15] - Hull Health
+
+HIGH PRIORITY (Level 12-13):
+  9. ID: 2077375366  [12/13] - Cerritos Warp Range
+ 10. ID: 3873396935  [12/13] - Titan-A Warp Range
+
+VERY CLOSE (Level 11-12):
+ 11. ID: 3962722959  [11/12] - Borg Cube Cutting Beam
+
+VERY CLOSE (Level 10-11):
+ 12. ID: 1964943769  [10/11] - Vi'dar Talios Warp Range
+
+VERY CLOSE (Level 9-10):
+ 13. ID: 3043001700  [ 9/10] - Isolytic Damage vs Augment
+ 14. ID: 4226632393  [ 9/10] - (damage/combat)
+ 15. ID: 301037779   [ 9/10] - Mining Rate
+ 16. ID: 3334225187  [ 9/10] - Federation Protected Cargo
+ 17. ID: 722452923   [ 9/10] - Grade 4+ Ship Defense
+ 18. ID: 2838424936  [ 9/10] - Isolytic Damage vs Players
+ 19. ID: 359471113   [ 9/10] - Cost Efficiency
+ 20. ID: 2587994517  [ 9/10] - Base Damage All Ships
+ 21. ID: 1371959770  [ 9/10] - Relativity Max Cargo
+
+VERY CLOSE (Level 4-5):
+ 22. ID: 2804728573  [ 4/5] - Efficiency
+ 23. ID: 707412031   [ 4/5] - Ship Parts Cost
+ 24. ID: 2329726922  [ 4/5] - Explorer Combat
+ 25. ID: 277835639   [ 4/5] - Interceptor Combat
+ 26. ID: 193249269   [ 4/5] - Critical Hit Reduction
+ 27. ID: 3785244918  [ 4/5] - Battleship Efficiency
+ 28. ID: 2603008039  [ 4/5] - FKR Mitigation
+ 29. ID: 4237660065  [ 4/5] - (combat ability)
+ 30. ID: 535293942   [ 4/5] - Critical Hit Chance
+
+NEARLY STARTING (Level 1-2):
+ 31. ID: 2670750398  [ 1/2] - Priority Reserve Grants ⭐ UNIQUE
+ 32. ID: 3549356806  [ 1/2] - Challenger Tokens ⭐ UNIQUE
+ 33. ID: 4117159663  [ 1/2] - (special ability)
+ 34. ID: 4151993325  [ 1/2] - (special ability)
+ 35. ID: 1695944522  [ 1/2] - Non-Armada Hostiles
+
+================================================================================
+                      RECOMMENDED COMPLETION ORDER
+================================================================================
+
+FIRST (Today/Tomorrow):
+  1. Level 19/20 research (almost done!)
+  2. Level 14/15 research (8 items)
+  
+SECOND (Next 2-3 days):
+  3. Level 9/10 research (9 items) 
+  4. Level 4/5 research (9 items)
+
+THIRD (This week):
+  5. Level 12-13, 11-12, 10-11 research (3 items)
+  6. Level 1-2 research (5 items)
+
+THEN:
+  → Move to TIER 2 (40 items with 2 levels each)
+  → Repeat this process
+
+================================================================================
+                         TIER 2 PREVIEW (NEXT)
+                      (40 ITEMS - 2 LEVELS EACH)
+================================================================================
+
+Once you finish Tier 1, immediately move to:
+- 40 more research items that need just 2 more levels
+- Similar impact as Tier 1 items
+- Should take 1-2 weeks depending on resource availability
+
+Sample high-priority Tier 2:
+  • ID: 1873364237  [13/15] - (stat boost)
+  • ID: 1112088832  [13/15] - (stat boost) 
+  • ID: 2444302565  [10/12] - (combat related)
+  • Multiple [8/10] research items (9 total)
+
+================================================================================
+                           INVENTORY STATUS
+================================================================================
+
+You currently have: 684 inventory items
+
+This should be sufficient for most research. You may need to:
+1. Gather specific materials for high-cost research
+2. Use inventory strategically (expensive items first)
+3. Prioritize based on what materials you have
+
+================================================================================
+                           30-DAY GOAL PLAN
+================================================================================
+
+WEEK 1:
+  Target: Complete 10-15 of the Tier 1 (1-level) items
+  Expected: Unlock 10-15 stat boosts
+  Time: 3-5 hours
+
+WEEK 2:
+  Target: Finish remaining Tier 1 items (15-20 more)
+  Expected: Complete ALL single-level research
+  Time: 3-5 hours
+  Reward: Major power boost across the board
+
+WEEK 3-4:
+  Target: Start and complete 20-30 of Tier 2 items
+  Expected: Get through most 2-level research
+  Time: 5-7 hours
+  Reward: Continued stat improvements
+
+30-DAY RESULT:
+  → 50-65 research completions
+  → ~1,170-1,180 research completed (77-78% progress)
+  → Significant power increase
+  → Great momentum going into Q4
+
+================================================================================
+                              KEY TAKEAWAYS
+================================================================================
+
+✓ You're at 74% completion - doing well!
+
+✓ 35 items are ready for final push - do these ASAP
+
+✓ Following Tier 1→2→3 approach gives steady progress
+
+✓ First week can yield 10-15 quick completions
+
+✓ Focus on high-impact items (officer stats, ship bonuses)
+
+✓ Don't get stuck on difficult items (80+ level gaps) - come back later
+
+✓ Keep momentum - once you start, keep going!
+
+================================================================================
+                         NEXT IMMEDIATE ACTION
+================================================================================
+
+1. SYNC YOUR GAME DATA
+   Command: ./build/linux/x86_64/release/stfctool sync-all
+   
+   This updates your research levels from July 13 to NOW.
+   You may have already completed some of these!
+
+2. GATHER MATERIALS
+   Check which Tier 1 items you have resources for
+   Gather for your top 5 priorities
+   
+3. START RESEARCH
+   Begin with the 2 level 19/20 items
+   Then move to the level 14/15 items
+   
+4. TRACK PROGRESS
+   Check back in 1 week
+   You should have 10+ more completions
+
+================================================================================
+
+Generated: September 7, 2026
+Status: Ready for Action
+Next Review: September 14, 2026
+
+Your research journey awaits! Start with Tier 1 today.
+
+================================================================================

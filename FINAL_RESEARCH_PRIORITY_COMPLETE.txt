@@ -1,0 +1,303 @@
+================================================================================
+           COMPLETE RESEARCH PRIORITY - MASTER ROADMAP
+        Prime Research + Regular Research + Resource Strategy
+================================================================================
+
+Generated: September 7, 2026
+Final Analysis: ALL research types ranked by affordability + impact
+
+================================================================================
+                            QUICK SUMMARY
+================================================================================
+
+YOUR SITUATION:
+├─ Total Research: 1,509 (you have data for)
+├─ Completed: 1,117 (74%)
+├─ Incomplete: 392 items to complete
+├─ Prime Research: 104 total items
+└─ Premium Research: 9 items you can afford NOW!
+
+YOU CAN DO RIGHT NOW:
+├─ ⭐ 9 PRIME RESEARCH (highest priority!)
+├─ ✅ 592 Regular research (by affordability)
+└─ TOTAL: 601 research items ready to go!
+
+RESOURCE SITUATION:
+├─ Dilithium: SHORT 569 TRILLION (bottleneck!)
+├─ Officer Skill Points: Almost none
+├─ Specialty Resources: Many depleted
+└─ BUT: You have plenty for these 9 Prime items!
+
+================================================================================
+                    PHASE 1: PRIME RESEARCH (THIS WEEK!)
+================================================================================
+
+⭐⭐⭐ DO THESE FIRST - ONLY 9 AFFORDABLE ⭐⭐⭐
+
+These are PREMIUM research with "Prime" in the name. Most are 1 level away!
+
+IMMEDIATE COMPLETIONS (1 Level - Finish Today):
+─────────────────────────────────────────────
+
+1. 💎 ID: 1174219208 | G4 Prime Parts Cost | L0/1 ⭐⭐⭐
+   Impact: HIGH - Reduces G4 ship parts cost FOREVER
+   Action: COMPLETE TODAY
+
+2. 💎 ID: 3742524684 | G5 Prime Parts Cost | L0/1 ⭐⭐⭐
+   Impact: HIGH - Reduces G5 ship parts cost FOREVER
+   Action: COMPLETE TODAY
+
+3. 💎 ID: 1580726913 | Prime Defiant Ability Efficiency | L0/1 ⭐⭐⭐
+   Impact: MEDIUM - Reduces Defiant cost
+   Action: COMPLETE TODAY
+
+4. 💎 ID: 2825767529 | Prime Mining XP | L0/1 ⭐⭐⭐
+   Impact: MEDIUM - Boosts mining XP gains
+   Action: COMPLETE TODAY
+
+QUICK WINS (2-4 Levels - This Week):
+────────────────────────────────────
+
+5. 💎 ID: 2947811289 | G5 Prime Station Efficiency | L1/3 (2 left)
+   Impact: MEDIUM - Station cost reduction
+   Status: Already 1/3 done!
+
+6. 💎 ID: 2605829763 | Prime Efficient Ship Parts | L7/10 (3 left)
+   Impact: MEDIUM - Ship parts cost reduction
+   Status: Already 70% done!
+
+7. 💎 ID: 3944757612 | G3 Prime Station Efficiency | L0/3 (3 left)
+   Impact: MEDIUM - G3 station cost reduction
+
+8. 💎 ID: 2135693598 | G4 Prime Station Efficiency | L0/3 (3 left)
+   Impact: MEDIUM - G4 station cost reduction
+
+9. 💎 ID: 993783637 | Prime Efficient Ship Engineering | L6/10 (4 left)
+   Impact: MEDIUM - Ship engineering cost reduction
+   Status: Already 60% done!
+
+TOTAL PHASE 1: 9 Prime research = MAJOR cost savings!
+
+================================================================================
+                  PHASE 2: REGULAR RESEARCH (WEEKS 2-4+)
+================================================================================
+
+After Prime research, work through regular research systematically.
+
+YOU CAN AFFORD: 592 regular research items
+
+PRIORITY ORDER (BY IMPACT):
+
+1. COST REDUCTION (109 items affordable)
+   ├─ Why: Reduces costs for EVERYTHING else
+   ├─ Best First: 3 items at L0/1 that are FREE
+   │  ├─ ID: 1174219208 | G4 Prime Parts Cost
+   │  ├─ ID: 3742524684 | G5 Prime Parts Cost
+   │  └─ ID: 1580726913 | Prime Defiant Ability Efficiency
+   ├─ Then: Items at 2-3 levels
+   └─ Total Benefit: Every 1% cost reduction = huge savings
+
+2. TIME REDUCTION (2 items affordable)
+   ├─ Why: Speeds up research, construction, healing
+   ├─ Items: IDs 3506905707, 55658170
+   └─ Why Second: Speeds up everything else
+
+3. HULL HEALTH (55 items affordable)
+   ├─ Why: Survival in combat
+   ├─ Best First: ID 713042947 | L19/20 (1 left!)
+   └─ Then: IDs at 2-5 levels
+
+4. ATTACK (147 items affordable) ← BEST CATEGORY!
+   ├─ Why: Damage output
+   ├─ Best First: ID 722452923 | L9/10 (1 left!)
+   ├─ Best First: IDs at L9/10 (many available!)
+   └─ Total: 147 affordable items!
+
+5. DEFENSE (52 items affordable)
+   ├─ Why: Damage reduction
+   ├─ Best First: ID 1852208276 | L0/1 (1 left!)
+   └─ Then: Work through 2-10 level items
+
+6. SPEED (25 items affordable)
+   ├─ Why: Warp range, impulse speed
+   └─ Best First: IDs at L12-14/15 (nearly done!)
+
+7. CARGO (30 items affordable)
+   ├─ Why: Carrying capacity
+   └─ Best First: 2 items at L9/10 (almost done!)
+
+8. OFFICER STATS (29 items affordable)
+   ├─ Why: Crew effectiveness
+   └─ Best First: 2 items at L19/20 & L9/10 (nearly done!)
+
+9. SHIP UNLOCK (11 items affordable)
+   ├─ Why: New ships & features
+   └─ Best First: 2 items at L1/2 (almost done!)
+
+10. OTHER (132 items affordable)
+    ├─ Why: Miscellaneous bonuses
+    └─ Best First: Many at L9/10 (nearly done!)
+
+================================================================================
+                   PHASE 3: RESOURCE FARMING (ONGOING)
+================================================================================
+
+While completing Phase 1 & 2, you MUST farm resources.
+
+CRITICAL SHORTAGES:
+├─ Dilithium: SHORT 569 TRILLION 🚨 PRIORITY #1!
+├─ Σ-Dilithium: Short 105 BILLION
+├─ Σ-Tritanium: Short 28.4 BILLION
+├─ Officer Skill Points: Almost none (need 100K+)
+└─ Various specialty resources: Many depleted
+
+FARMING STRATEGY:
+1. Phase 1: Complete 9 Prime research
+2. Phase 2: Complete regular research (uses minimal Dilithium)
+3. Parallel: Farm Dilithium aggressively
+4. Once you have Dilithium: Tackle remaining 95 Prime + 856 regular research
+
+BENEFIT: Each COST REDUCTION completed = resources saved for farming!
+
+================================================================================
+                      COMPLETE WEEK-BY-WEEK PLAN
+================================================================================
+
+WEEK 1: PRIME RESEARCH PUSH
+──────────────────────────
+
+Monday-Wednesday:
+├─ Complete 4 instant Prime research (1 level each)
+│  └─ IDs: 1174219208, 3742524684, 1580726913, 2825767529
+├─ Time: ~30 minutes
+└─ Gain: 4 Prime completions!
+
+Thursday-Friday:
+├─ Start 5 quick-win Prime research (2-4 levels each)
+├─ Complete at least 1-2 of them
+└─ IDs: 2947811289, 2605829763, 3944757612, 2135693598, 993783637
+
+Saturday-Sunday:
+├─ Complete remaining quick-win Prime
+├─ Begin farming for next phase
+└─ Gain: All 9 Prime research done!
+
+WEEK 1 TOTAL: 9 Prime completions + resource farming started
+
+WEEK 2: COST REDUCTION FOCUS
+───────────────────────────
+
+├─ Do COST REDUCTION regular research
+├─ Focus on items at L0/1 (many FREE!)
+├─ Complete: 10-20 items
+├─ Continue farming Dilithium
+└─ Benefit: Save resources for all future research!
+
+WEEK 3-4: MIXED RESEARCH
+──────────────────────
+
+├─ TIME REDUCTION: Complete 2 items
+├─ HULL HEALTH: Do 10-20 items (survival!)
+├─ ATTACK: Do 20-30 items (best category!)
+├─ Continue farming
+└─ Goal: Complete 50+ regular research
+
+MONTH 2+: SUSTAIN & SCALE
+────────────────────────
+
+├─ Continue through regular research (DEFENSE, SPEED, CARGO, etc.)
+├─ Maintain Dilithium farming
+├─ Check monthly: Any new affordable Prime research?
+└─ Long-term goal: All 1,448 incomplete research
+
+================================================================================
+                        PRIORITY CHECKLIST
+================================================================================
+
+IMMEDIATE (TODAY):
+  ☐ Complete: ID 1174219208 | G4 Prime Parts Cost (L0/1)
+  ☐ Complete: ID 3742524684 | G5 Prime Parts Cost (L0/1)
+  ☐ Complete: ID 1580726913 | Prime Defiant Ability Efficiency (L0/1)
+  ☐ Complete: ID 2825767529 | Prime Mining XP (L0/1)
+
+WEEK 1 (Days 2-7):
+  ☐ Complete: ID 2947811289 | G5 Prime Station Efficiency (2 left)
+  ☐ Complete: ID 2605829763 | Prime Efficient Ship Parts (3 left)
+  ☐ Complete: ID 3944757612 | G3 Prime Station Efficiency (3 left)
+  ☐ Complete: ID 2135693598 | G4 Prime Station Efficiency (3 left)
+  ☐ Complete: ID 993783637 | Prime Efficient Ship Engineering (4 left)
+
+WEEKS 2-4:
+  ☐ Do COST REDUCTION research (109 items)
+  ☐ Do TIME REDUCTION research (2 items)
+  ☐ Do HULL HEALTH research (55 items)
+  ☐ Do ATTACK research (147 items)
+  ☐ Continue Dilithium farming
+
+ONGOING:
+  ☐ Monitor Prime research for newly affordable items
+  ☐ Farm Dilithium (569T shortage!)
+  ☐ Complete regular research systematically
+  ☐ Check monthly for farming progress
+
+================================================================================
+                         EXPECTED RESULTS
+================================================================================
+
+BY END OF WEEK 1:
+├─ Prime research: 9/104 (9%)
+├─ Regular research: ~10 additional
+└─ Total: 1,126/1,509 research (75%)
+
+BY END OF MONTH 1:
+├─ Prime research: 9/104 (9%)
+├─ Regular research: ~100-150 additional
+├─ Total: 1,226-1,276/1,509 research (81-85%)
+└─ Cost savings: MASSIVE from Cost Reduction research!
+
+BY END OF MONTH 2:
+├─ Prime research: 15-20/104 (15-19%) (as you farm resources)
+├─ Regular research: ~200-300 additional
+├─ Total: 1,326-1,426/1,509 research (88-94%)
+└─ Approaching completion!
+
+================================================================================
+                         KEY TAKEAWAYS
+================================================================================
+
+1. PRIME RESEARCH FIRST
+   └─ Only 9 affordable now, do them TODAY
+   └─ Each saves money forever (Cost Reduction focus!)
+   └─ Don't delay!
+
+2. COST REDUCTION IS YOUR FRIEND
+   └─ Each one reduces costs for all future research
+   └─ 109 affordable regular items in this category
+   └─ Priority #2 after Prime research
+
+3. REGULAR RESEARCH IS ABUNDANT
+   └─ 592 items you can afford
+   └─ Many are 1 level away (quick wins!)
+   └─ Attack has 147 items (best category!)
+
+4. DILITHIUM IS YOUR BOTTLENECK
+   └─ You're short 569 TRILLION
+   └─ Farm it while doing Phase 1 & 2
+   └─ Will unlock many more Prime/regular research
+
+5. TIME > RESOURCES
+   └─ You can afford to do lots of research
+   └─ But need TIME to complete them
+   └─ Prioritize by IMPACT, not by "closest to done"
+
+================================================================================
+                       FINAL RECOMMENDATION
+================================================================================
+
+✅ PHASE 1 (TODAY): Complete 4 instant Prime (1 hour max)
+✅ PHASE 2 (THIS WEEK): Complete 5 quick-win Prime (2-3 hours)
+✅ PHASE 3 (WEEK 2+): Systematic regular research + farming
+
+This strategy maximizes value per resource and time spent!
+
+================================================================================

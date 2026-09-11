@@ -1,0 +1,226 @@
+================================================================================
+                   CORRECTED RESEARCH PRIORITY STRATEGY
+                        IMPACT-BASED + COMPLETABLE
+================================================================================
+
+Generated: September 7, 2026
+Previously: Wrong (by levels only), Now: RIGHT (by impact + what you can do)
+
+================================================================================
+                            WHAT YOU HAVE
+================================================================================
+
+Total Research: 1,509 (you have data for)
+Completed: 1,117 (74%)
+Incomplete: 392
+
+PRIME RESEARCH (Premium Currency):
+├─ Ready to do: 22 items
+├─ Blocked by requirements: 53 items
+└─ Total: 75 Prime research
+
+NON-PRIME RESEARCH:
+├─ Regular research items needing completion: 134 items
+└─ Closest to completion: 50+ items at 1-2 levels
+
+================================================================================
+                      THE REAL PRIORITY ORDER
+================================================================================
+
+PHASE 1: ULTRA-CHEAP PRIMES (Do this WEEK 1)
+────────────────────────────────────────────
+
+Do these 4 Prime research items - they cost basically NOTHING:
+
+  1. ID: 1263643061 [L0/5] - 10,498 paid currency ⭐ FIRST
+  2. ID: 1374334713 [L0/5] - 10,498 paid currency ⭐ FIRST
+  3. ID: 462136367  [L0/5] - 10,498 paid currency ⭐ FIRST
+  4. ID: 2961304922 [L0/10] - 32,612,501 paid currency ✅ SECOND
+
+TOTAL COST: ~32.6 MILLION currency
+RESULT: 4 new Prime completions
+
+WHY THESE? Because:
+- Dirt cheap (first 3 cost barely anything)
+- They're PRIME research = major stat boosts
+- Quick wins = momentum
+
+
+PHASE 2: PARTIALLY-DONE PRIMES (WEEK 2-3)
+───────────────────────────────────────────
+
+Do these next - you're already 30-60% through them!
+
+  5. ID: 3538486382 [L1/10] - 44,010,001 currency (10% done, 9 left)
+  6. ID: 2215147317 [L4/10] - 85,678,105 currency (40% done, 6 left)
+  7. ID: 2521282635 [L4/10] - 85,678,105 currency (40% done, 6 left)
+  8. ID: 3877680711 [L3/10] - 98,250,001 currency (30% done, 7 left)
+
+TOTAL COST: ~269.6 MILLION currency
+RESULT: 8 total Prime completions (4+4)
+
+WHY THESE? Because:
+- You're already well into them (finish what you started!)
+- Still reasonable cost (not billions)
+- Each gives you 6-9 more levels toward completion
+- Major power boost
+
+
+PHASE 3: NEAR-MAXED PRIMES (WEEK 4+)
+──────────────────────────────────────
+
+After completing 8 Primes above, do these:
+
+  22. ID: 3250791615 [L7/10] - 2,759,577,111 currency (only 3 left!) ⭐
+  12. ID: 3670224114 [L6/10] - 196,245,001 currency (only 4 left!)
+  21. ID: 1484952453 [L0/1] - 1,244,852,857 currency (only 1 left!)
+
+THEN do items 9-20 in order of cost (151M - 721M each)
+
+WHY? Because:
+- These are finish-lines you're already on
+- Item #22 costs HUGE but you're 70% done
+- Item #21 is only 2 levels total but costs billions
+- Strategic momentum
+
+
+PHASE 4: UNLOCK BLOCKERS (MONTH 2)
+───────────────────────────────────
+
+After doing Primes 1-22, unlock these prerequisite research:
+
+Need to unlock:
+├─ Research 2787198928 (you have L1, need L2) → unlocks 2 more Primes
+├─ Research 3121666166 (you have L1, need L2) → unlocks 1 more Prime
+├─ Research 1562354019 (you have L3, need L4) → unlocks 1 more Prime
+└─ Research 2215147317 (you have L4, need L5) → unlocks 2 more Primes
+
+Once unlocked, do these blocked Primes:
+- ID: 2785242594 [L1/10] - 576,603,777 currency
+- ID: 1193344395 [L1/10] - 715,200,264 currency
+- ID: 3731991411 [L1/10] - 152,374,333 currency
+- ID: 3211942148 [L5/10] - 85,678,105 currency
+- ID: 2875366414 [L6/10] - 128,336,273 currency
+- ID: 394680012  [L6/10] - 128,336,273 currency
+
+
+PHASE 5: FILL IN NON-PRIME GAPS (ONGOING)
+──────────────────────────────────────────
+
+While working on Primes, work on non-Prime research:
+
+50+ NON-PRIME research at 1-2 levels remaining:
+  - ID: 4237660065 [L4/5] - 1 level
+  - ID: 2329726922 [L4/5] - 1 level
+  - ID: 277835639 [L4/5] - 1 level
+  - ID: 3785244918 [L4/5] - 1 level
+  - IDs: 2987032964 through 565195017 [L0/1] - 1 level each (30+ items)
+  + 50 more at 2 levels remaining
+
+WHY? Because:
+- These give you more power without paid currency cost
+- They're close to done anyway
+- Fills the gaps while waiting for Prime resources
+
+
+================================================================================
+                         SUMMARY STRATEGY
+================================================================================
+
+WEEK 1:
+  Do: Ultra-cheap Primes (IDs: 1263643061, 1374334713, 462136367, 2961304922)
+  Cost: 32.6M currency
+  Gain: 4 Prime completions + stat boosts
+  
+WEEK 2-3:
+  Do: Partially-done Primes (IDs: 3538486382, 2215147317, 2521282635, 3877680711)
+  Cost: 269.6M currency
+  Gain: 4 more Prime completions (8 total)
+  
+WEEK 4+:
+  Do: Near-maxed Primes (IDs: 3250791615, 3670224114, 1484952453, etc.)
+  Cost: 2.7B+ currency
+  Gain: Continued Prime progress + major power boost
+  
+MONTH 2:
+  Unlock blockers first
+  Then do the remaining 6 blocked Primes
+  Do non-Prime research as time/resources allow
+
+RESULT BY END OF SEPTEMBER:
+  ✅ Complete 8 Primes (22% of Prime research)
+  ✅ Unlock 4 more Prime chains
+  ✅ Power boost from all stat increases
+  ✅ Clear path to 75 total Primes by Q1 2027
+
+
+================================================================================
+                     WHAT THIS FIXES
+================================================================================
+
+OLD APPROACH (WRONG):
+  ❌ Prioritized by "closest to completion" only
+  ❌ Didn't check what you could actually do
+  ❌ Ignored impact (all research treated equally)
+  ❌ No strategic order
+  ❌ No focus on Prime research
+
+NEW APPROACH (RIGHT):
+  ✅ Prioritizes by IMPACT (Prime > Non-Prime)
+  ✅ Checks what you can ACTUALLY COMPLETE (no blockers)
+  ✅ Cost-benefit analysis (cheapest first)
+  ✅ Strategic order (quick wins → bigger wins)
+  ✅ Focus on Prime research (paid currency)
+  ✅ Considers your current progress (already 10-70% through some!)
+
+
+================================================================================
+                          YOUR ADVANTAGES
+================================================================================
+
+You're already partially through items:
+  - 3538486382: 10% done (L1/10)
+  - 2215147317: 40% done (L4/10)
+  - 2521282635: 40% done (L4/10)
+  - 3877680711: 30% done (L3/10)
+  - 3250791615: 70% done (L7/10)
+  - 3670224114: 60% done (L6/10)
+
+This means:
+  → You're not starting from 0
+  → Finishing these gives faster sense of completion
+  → Less work overall to reach 22 Prime completions
+
+
+================================================================================
+                       NEXT IMMEDIATE ACTION
+================================================================================
+
+1. Sync your game data:
+   ./build/linux/x86_64/release/stfctool sync-all
+
+2. Check your paid currency balance:
+   How much do you have available?
+
+3. Start with Phase 1:
+   Get the 4 ultra-cheap Primes (32.6M total cost)
+
+4. Track progress:
+   Check back in 1 week - you should have 4 Primes done!
+
+5. Move to Phase 2:
+   Continue with the partially-done Primes
+
+
+================================================================================
+
+This is a REAL priority strategy based on:
+✅ Impact (Prime research first)
+✅ Completability (what you can do now)
+✅ Cost-benefit (cheapest wins first)
+✅ Your actual progress (already partway through 6 items!)
+✅ Strategic order (momentum and power growth)
+
+Not just "levels remaining" - which was my mistake before!
+
+================================================================================

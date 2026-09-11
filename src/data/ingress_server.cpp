@@ -14,6 +14,139 @@ using json = nlohmann::json;
 
 namespace stfc {
 
+// ───────────────────────────────────────────────────────────────────────────
+// Schema Validation Functions (DATA INTEGRITY FIX)
+// ───────────────────────────────────────────────────────────────────────────
+
+struct ValidationError {
+    std::string field;
+    std::string message;
+};
+
+// Validate research data before accepting
+static std::vector<ValidationError> validate_research(const json& elem) {
+    std::vector<ValidationError> errors;
+    
+    if (!elem.contains("rid") || !elem["rid"].is_number()) {
+        errors.push_back({"rid", "Missing or invalid research ID"});
+    }
+    
+    if (elem.contains("level")) {
+        try {
+            int level = elem["level"].get<int>();
+            if (level < 0) {
+                errors.push_back({"level", "Research level cannot be negative"});
+            }
+            if (level > 25) {
+                errors.push_back({"level", "Research level exceeds maximum (25)"});
+            }
+        } catch (...) {
+            errors.push_back({"level", "Invalid level value"});
+        }
+    }
+    
+    return errors;
+}
+
+// Validate officer data before accepting
+static std::vector<ValidationError> validate_officer(const json& elem) {
+    std::vector<ValidationError> errors;
+    
+    if (!elem.contains("oid") || !elem["oid"].is_number()) {
+        errors.push_back({"oid", "Missing or invalid officer ID"});
+    }
+    
+    if (elem.contains("level")) {
+        try {
+            int level = elem["level"].get<int>();
+            if (level < 1 || level > 120) {
+                errors.push_back({"level", "Officer level out of range (1-120)"});
+            }
+        } catch (...) {
+            errors.push_back({"level", "Invalid level value"});
+        }
+    }
+    
+    if (elem.contains("rank")) {
+        try {
+            int rank = elem["rank"].get<int>();
+            if (rank < 0 || rank > 6) {
+                errors.push_back({"rank", "Officer rank out of range (0-6)"});
+            }
+        } catch (...) {
+            errors.push_back({"rank", "Invalid rank value"});
+        }
+    }
+    
+    return errors;
+}
+
+// Validate building data before accepting
+static std::vector<ValidationError> validate_building(const json& elem) {
+    std::vector<ValidationError> errors;
+    
+    if (!elem.contains("bid") || !elem["bid"].is_number()) {
+        errors.push_back({"bid", "Missing or invalid building ID"});
+    }
+    
+    if (elem.contains("level")) {
+        try {
+            int level = elem["level"].get<int>();
+            if (level < 0 || level > 100) {
+                errors.push_back({"level", "Building level out of range (0-100)"});
+            }
+        } catch (...) {
+            errors.push_back({"level", "Invalid level value"});
+        }
+    }
+    
+    return errors;
+}
+
+// Validate ship data before accepting
+static std::vector<ValidationError> validate_ship(const json& elem) {
+    std::vector<ValidationError> errors;
+    
+    if (!elem.contains("psid") || !elem["psid"].is_number()) {
+        errors.push_back({"psid", "Missing or invalid ship ID"});
+    }
+    
+    if (elem.contains("level")) {
+        try {
+            int level = elem["level"].get<int>();
+            if (level < 1 || level > 100) {
+                errors.push_back({"level", "Ship level out of range (1-100)"});
+            }
+        } catch (...) {
+            errors.push_back({"level", "Invalid level value"});
+        }
+    }
+    
+    return errors;
+}
+
+// Run appropriate validation based on type
+static std::vector<ValidationError> validate_element(const json& elem) {
+    if (!elem.contains("type") || !elem["type"].is_string()) {
+        return {{"type", "Missing or invalid type field"}};
+    }
+    
+    std::string etype = elem["type"].get<std::string>();
+    
+    if (etype == "research") {
+        return validate_research(elem);
+    } else if (etype == "officer") {
+        return validate_officer(elem);
+    } else if (etype == "module") {
+        return validate_building(elem);
+    } else if (etype == "ship") {
+        return validate_ship(elem);
+    }
+    
+    // Other types have minimal validation for now
+    return {};
+}
+
 IngressServer::IngressServer(const std::string& data_dir, int port)
     : data_dir_(data_dir), port_(port) {
     fs::create_directories(data_dir_);
@@ -120,46 +253,54 @@ void IngressServer::run_server() {
             }
             std::lock_guard<std::mutex> lock(data_mutex_);
 
-            // Community Mod marks first sync per stream, not for the whole account.
-            // Clear only domains present in this payload so asynchronous first
-            // batches do not wipe unrelated data that arrived moments earlier.
+            // Community Mod marks first sync per stream via X-PRIME-SYNC header.
+            // Instead of clearing data (DATA LOSS FIX), we increment version numbers.
+            // This allows multiple concurrent streams and prevents data loss from
+            // late-arriving headers. Old items with stale versions can be filtered in queries.
+            static int64_t global_stream_version = 0;
             if (is_first_sync) {
-                if (batch_types.count("officer")) player_data_.officers.clear();
-                if (batch_types.count("ship")) player_data_.ships.clear();
-                if (batch_types.count("research")) player_data_.researches.clear();
-                if (batch_types.count("module")) player_data_.buildings.clear();
-                if (batch_types.count("resource")) player_data_.resources.clear();
-                if (batch_types.count("buff") || batch_types.count("expired_buff")) player_data_.buffs.clear();
-                if (batch_types.count("job") || batch_types.count("completed_job")) player_data_.jobs.clear();
-                if (batch_types.count("inventory")) player_data_.inventory.clear();
-                if (batch_types.count("slot")) player_data_.slots.clear();
-                if (batch_types.count("trait")) player_data_.traits.clear();
-                if (batch_types.count("ft")) player_data_.techs.clear();
-                if (batch_types.count("mission") || batch_types.count("active_mission")) player_data_.missions.clear();
-                if (batch_types.count("platform_event")) player_data_.events.clear();
+                int64_t new_version = ++global_stream_version;
+                if (batch_types.count("officer")) player_data_.officer_stream_version = new_version;
+                if (batch_types.count("ship")) player_data_.ship_stream_version = new_version;
+                if (batch_types.count("research")) player_data_.research_stream_version = new_version;
+                if (batch_types.count("module")) player_data_.building_stream_version = new_version;
+                if (batch_types.count("resource")) player_data_.resource_stream_version = new_version;
+                if (batch_types.count("buff") || batch_types.count("expired_buff")) player_data_.buff_stream_version = new_version;
+                if (batch_types.count("job") || batch_types.count("completed_job")) player_data_.job_stream_version = new_version;
+                if (batch_types.count("platform_event")) player_data_.event_stream_version = new_version;
             }
 
-            for (auto& elem : arr) {
-                if (!elem.contains("type") || !elem["type"].is_string()) continue;
-                std::string etype = elem["type"].get<std::string>();
-                type_counts[etype]++;
+             for (auto& elem : arr) {
+                 if (!elem.contains("type") || !elem["type"].is_string()) continue;
+                 std::string etype = elem["type"].get<std::string>();
+                 type_counts[etype]++;
 
-                if (etype == "officer") {
+                 // Validate element before processing (DATA INTEGRITY FIX)
+                 auto validation_errors = validate_element(elem);
+                 if (!validation_errors.empty()) {
+                     // Skip invalid elements - don't process them
+                     std::string error_msg = "Validation failed for type=" + etype + ": ";
+                     for (const auto& err : validation_errors) {
+                         error_msg += err.field + "=" + err.message + "; ";
+                     }
+                     add_sync_event(etype + "_validation_error", 1, false, error_msg);
+                     continue;
+                 }
+
+                 if (etype == "officer") {
                     PlayerOfficer po;
                     po.officer_id = elem.value("oid", (int64_t)0);
                     po.rank = elem.value("rank", 0);
                     po.level = elem.value("level", 0);
                     po.shard_count = elem.value("shard_count", 0);
-                    // Upsert by officer_id
-                    bool found = false;
-                    for (auto& existing : player_data_.officers) {
-                        if (existing.officer_id == po.officer_id) {
-                            existing = po;
-                            found = true;
-                            break;
-                        }
+                    // Upsert by officer_id (using hash map for O(1) lookup)
+                    auto it = player_data_.officer_id_to_idx.find(po.officer_id);
+                    if (it != player_data_.officer_id_to_idx.end()) {
+                        player_data_.officers[it->second] = po;
+                    } else {
+                        player_data_.officer_id_to_idx[po.officer_id] = player_data_.officers.size();
+                        player_data_.officers.push_back(po);
                     }
-                    if (!found) player_data_.officers.push_back(po);
 
                 } else if (etype == "ship") {
                     PlayerShip ps;
@@ -173,58 +314,54 @@ void IngressServer::run_server() {
                             if (comp.is_number()) ps.components.push_back(comp.get<int64_t>());
                         }
                     }
-                    bool found = false;
-                    for (auto& existing : player_data_.ships) {
-                        if (existing.ship_id == ps.ship_id) {
-                            existing = ps;
-                            found = true;
-                            break;
-                        }
+                    // Upsert by ship_id (using hash map for O(1) lookup)
+                    auto it = player_data_.ship_id_to_idx.find(ps.ship_id);
+                    if (it != player_data_.ship_id_to_idx.end()) {
+                        player_data_.ships[it->second] = ps;
+                    } else {
+                        player_data_.ship_id_to_idx[ps.ship_id] = player_data_.ships.size();
+                        player_data_.ships.push_back(ps);
                     }
-                    if (!found) player_data_.ships.push_back(ps);
 
                 } else if (etype == "research") {
                     PlayerResearch pr;
                     pr.research_id = elem.value("rid", (int64_t)0);
                     pr.level = elem.value("level", 0);
-                    bool found = false;
-                    for (auto& existing : player_data_.researches) {
-                        if (existing.research_id == pr.research_id) {
-                            existing = pr;
-                            found = true;
-                            break;
-                        }
+                    // Upsert by research_id (using hash map for O(1) lookup)
+                    auto it = player_data_.research_id_to_idx.find(pr.research_id);
+                    if (it != player_data_.research_id_to_idx.end()) {
+                        player_data_.researches[it->second] = pr;
+                    } else {
+                        player_data_.research_id_to_idx[pr.research_id] = player_data_.researches.size();
+                        player_data_.researches.push_back(pr);
                     }
-                    if (!found) player_data_.researches.push_back(pr);
 
                 } else if (etype == "module") {
                     // "module" = building in STFC mod terminology
                     PlayerBuilding pb;
                     pb.building_id = elem.value("bid", (int64_t)0);
                     pb.level = elem.value("level", 0);
-                    bool found = false;
-                    for (auto& existing : player_data_.buildings) {
-                        if (existing.building_id == pb.building_id) {
-                            existing = pb;
-                            found = true;
-                            break;
-                        }
+                    // Upsert by building_id (using hash map for O(1) lookup)
+                    auto it = player_data_.building_id_to_idx.find(pb.building_id);
+                    if (it != player_data_.building_id_to_idx.end()) {
+                        player_data_.buildings[it->second] = pb;
+                    } else {
+                        player_data_.building_id_to_idx[pb.building_id] = player_data_.buildings.size();
+                        player_data_.buildings.push_back(pb);
                     }
-                    if (!found) player_data_.buildings.push_back(pb);
 
                 } else if (etype == "resource") {
                     PlayerResource pr;
                     pr.resource_id = elem.value("rid", (int64_t)0);
                     pr.amount = elem.value("amount", (int64_t)0);
-                    bool found = false;
-                    for (auto& existing : player_data_.resources) {
-                        if (existing.resource_id == pr.resource_id) {
-                            existing = pr;
-                            found = true;
-                            break;
-                        }
+                    // Upsert by resource_id (using hash map for O(1) lookup)
+                    auto it = player_data_.resource_id_to_idx.find(pr.resource_id);
+                    if (it != player_data_.resource_id_to_idx.end()) {
+                        player_data_.resources[it->second] = pr;
+                    } else {
+                        player_data_.resource_id_to_idx[pr.resource_id] = player_data_.resources.size();
+                        player_data_.resources.push_back(pr);
                     }
-                    if (!found) player_data_.resources.push_back(pr);
 
                 } else if (etype == "buff") {
                     PlayerBuff pb;
@@ -235,23 +372,21 @@ void IngressServer::run_server() {
                     }
                     // else: expiry_time stays nullopt (permanent buff)
                     pb.expired = false;
-                    bool found = false;
-                    for (auto& existing : player_data_.buffs) {
-                        if (existing.buff_id == pb.buff_id) {
-                            existing = pb;
-                            found = true;
-                            break;
-                        }
+                    // Upsert by buff_id (using hash map for O(1) lookup)
+                    auto it = player_data_.buff_id_to_idx.find(pb.buff_id);
+                    if (it != player_data_.buff_id_to_idx.end()) {
+                        player_data_.buffs[it->second] = pb;
+                    } else {
+                        player_data_.buff_id_to_idx[pb.buff_id] = player_data_.buffs.size();
+                        player_data_.buffs.push_back(pb);
                     }
-                    if (!found) player_data_.buffs.push_back(pb);
 
                 } else if (etype == "expired_buff") {
                     int64_t bid = elem.value("bid", (int64_t)0);
-                    for (auto& existing : player_data_.buffs) {
-                        if (existing.buff_id == bid) {
-                            existing.expired = true;
-                            break;
-                        }
+                    // Lookup by buff_id (using hash map for O(1) lookup)
+                    auto it = player_data_.buff_id_to_idx.find(bid);
+                    if (it != player_data_.buff_id_to_idx.end()) {
+                        player_data_.buffs[it->second].expired = true;
                     }
 
                 } else if (etype == "job") {
@@ -266,24 +401,22 @@ void IngressServer::run_server() {
                     pj.building_id = elem.value("bid", (int64_t)0);
                     pj.level = elem.value("level", 0);
                     pj.completed = false;
-                    bool found = false;
-                    for (auto& existing : player_data_.jobs) {
-                        if (existing.uuid == pj.uuid) {
-                            existing = pj;
-                            found = true;
-                            break;
-                        }
+                    // Upsert by uuid (using hash map for O(1) lookup)
+                    auto it = player_data_.job_uuid_to_idx.find(pj.uuid);
+                    if (it != player_data_.job_uuid_to_idx.end()) {
+                        player_data_.jobs[it->second] = pj;
+                    } else {
+                        player_data_.job_uuid_to_idx[pj.uuid] = player_data_.jobs.size();
+                        player_data_.jobs.push_back(pj);
                     }
-                    if (!found) player_data_.jobs.push_back(pj);
 
                 } else if (etype == "completed_job") {
                     saw_job_payload = true;
                     std::string uuid = elem.value("uuid", "");
-                    for (auto& existing : player_data_.jobs) {
-                        if (existing.uuid == uuid) {
-                            existing.completed = true;
-                            break;
-                        }
+                    // Lookup by uuid (using hash map for O(1) lookup)
+                    auto it = player_data_.job_uuid_to_idx.find(uuid);
+                    if (it != player_data_.job_uuid_to_idx.end()) {
+                        player_data_.jobs[it->second].completed = true;
                     }
 
                 } else if (etype == "inventory") {
@@ -313,30 +446,29 @@ void IngressServer::run_server() {
                             ps.expiry_time = params["expiry_time"].get<int64_t>();
                         }
                     }
-                    bool found = false;
-                    for (auto& existing : player_data_.slots) {
-                        if (existing.slot_id == ps.slot_id) {
-                            existing = ps;
-                            found = true;
-                            break;
-                        }
+                    // Upsert by slot_id (using hash map for O(1) lookup)
+                    auto it = player_data_.slot_id_to_idx.find(ps.slot_id);
+                    if (it != player_data_.slot_id_to_idx.end()) {
+                        player_data_.slots[it->second] = ps;
+                    } else {
+                        player_data_.slot_id_to_idx[ps.slot_id] = player_data_.slots.size();
+                        player_data_.slots.push_back(ps);
                     }
-                    if (!found) player_data_.slots.push_back(ps);
 
                 } else if (etype == "trait") {
                     PlayerTrait pt;
                     pt.officer_id = elem.value("oid", (int64_t)0);
                     pt.trait_id = elem.value("tid", (int64_t)0);
                     pt.level = elem.value("level", 0);
-                    bool found = false;
-                    for (auto& existing : player_data_.traits) {
-                        if (existing.officer_id == pt.officer_id && existing.trait_id == pt.trait_id) {
-                            existing = pt;
-                            found = true;
-                            break;
-                        }
+                    // Upsert by (officer_id, trait_id) pair (using hash map for O(1) lookup)
+                    auto key = std::make_pair(pt.officer_id, pt.trait_id);
+                    auto it = player_data_.trait_key_to_idx.find(key);
+                    if (it != player_data_.trait_key_to_idx.end()) {
+                        player_data_.traits[it->second] = pt;
+                    } else {
+                        player_data_.trait_key_to_idx[key] = player_data_.traits.size();
+                        player_data_.traits.push_back(pt);
                     }
-                    if (!found) player_data_.traits.push_back(pt);
 
                 } else if (etype == "ft") {
                     // Forbidden tech / chaos tech
@@ -345,29 +477,27 @@ void IngressServer::run_server() {
                     pt.tier = elem.value("tier", 0);
                     pt.level = elem.value("level", 0);
                     pt.shard_count = elem.value("shard_count", 0);
-                    bool found = false;
-                    for (auto& existing : player_data_.techs) {
-                        if (existing.tech_id == pt.tech_id) {
-                            existing = pt;
-                            found = true;
-                            break;
-                        }
+                    // Upsert by tech_id (using hash map for O(1) lookup)
+                    auto it = player_data_.tech_id_to_idx.find(pt.tech_id);
+                    if (it != player_data_.tech_id_to_idx.end()) {
+                        player_data_.techs[it->second] = pt;
+                    } else {
+                        player_data_.tech_id_to_idx[pt.tech_id] = player_data_.techs.size();
+                        player_data_.techs.push_back(pt);
                     }
-                    if (!found) player_data_.techs.push_back(pt);
 
                 } else if (etype == "mission" || etype == "active_mission") {
                     PlayerMission pm;
                     pm.mission_id = elem.value("mid", (int64_t)0);
                     pm.active = (etype == "active_mission");
-                    bool found = false;
-                    for (auto& existing : player_data_.missions) {
-                        if (existing.mission_id == pm.mission_id) {
-                            existing = pm;
-                            found = true;
-                            break;
-                        }
+                    // Upsert by mission_id (using hash map for O(1) lookup)
+                    auto it = player_data_.mission_id_to_idx.find(pm.mission_id);
+                    if (it != player_data_.mission_id_to_idx.end()) {
+                        player_data_.missions[it->second] = pm;
+                    } else {
+                        player_data_.mission_id_to_idx[pm.mission_id] = player_data_.missions.size();
+                        player_data_.missions.push_back(pm);
                     }
-                    if (!found) player_data_.missions.push_back(pm);
 
                 } else if (etype == "battlelog") {
                     // Save raw to disk but don't parse into memory
@@ -469,16 +599,14 @@ void IngressServer::run_server() {
                         }
                     }
 
-                    // Upsert by config_id
-                    bool found = false;
-                    for (auto& existing : player_data_.events) {
-                        if (existing.config_id == pe.config_id) {
-                            existing = std::move(pe);
-                            found = true;
-                            break;
-                        }
+                    // Upsert by config_id (using hash map for O(1) lookup)
+                    auto it = player_data_.event_config_id_to_idx.find(pe.config_id);
+                    if (it != player_data_.event_config_id_to_idx.end()) {
+                        player_data_.events[it->second] = std::move(pe);
+                    } else {
+                        player_data_.event_config_id_to_idx[pe.config_id] = player_data_.events.size();
+                        player_data_.events.push_back(std::move(pe));
                     }
-                    if (!found) player_data_.events.push_back(std::move(pe));
                 }
                 // else: unknown type, counted but not processed
             }
@@ -1053,6 +1181,9 @@ void IngressServer::load_player_data() {
             }
         }
     }
+
+    // Rebuild indices for O(1) lookup performance (PERF FIX)
+    player_data_.rebuild_indices();
 }
 
 } // namespace stfc

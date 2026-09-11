@@ -5,10 +5,18 @@
 #include <string>
 #include <vector>
 #include <map>
+#include <unordered_map>
 #include <optional>
 #include <chrono>
 
 namespace stfc {
+
+// Hash function for std::pair<int64_t, int64_t> (for trait indices)
+struct hash_pair {
+    size_t operator()(const std::pair<int64_t, int64_t>& p) const {
+        return std::hash<int64_t>()(p.first) ^ (std::hash<int64_t>()(p.second) << 1);
+    }
+};
 
 // ---------------------------------------------------------------------------
 // Static game data (from api.spocks.club)
@@ -543,6 +551,85 @@ struct PlayerData {
     std::string player_name;
     std::chrono::system_clock::time_point last_sync;
     std::chrono::system_clock::time_point last_job_sync;
+
+    // Stream version tracking for first-sync handling (DATA LOSS FIX)
+    // Instead of clearing all data on X-PRIME-SYNC header, we track versions
+    // to allow multiple concurrent streams safely
+    int64_t officer_stream_version = 0;
+    int64_t ship_stream_version = 0;
+    int64_t research_stream_version = 0;
+    int64_t building_stream_version = 0;
+    int64_t resource_stream_version = 0;
+    int64_t buff_stream_version = 0;
+    int64_t job_stream_version = 0;
+    int64_t event_stream_version = 0;
+
+    // Index maps for O(1) lookups during upsert (PERF FIX)
+    std::unordered_map<int64_t, size_t> officer_id_to_idx;
+    std::unordered_map<int64_t, size_t> ship_id_to_idx;
+    std::unordered_map<int64_t, size_t> research_id_to_idx;
+    std::unordered_map<int64_t, size_t> building_id_to_idx;
+    std::unordered_map<int64_t, size_t> resource_id_to_idx;
+    std::unordered_map<int64_t, size_t> buff_id_to_idx;
+    std::unordered_map<int64_t, size_t> tech_id_to_idx;
+    std::unordered_map<std::string, size_t> job_uuid_to_idx;
+    std::unordered_map<std::string, size_t> event_config_id_to_idx;
+    std::unordered_map<std::pair<int64_t, int64_t>, size_t, hash_pair> trait_key_to_idx;
+    std::unordered_map<int64_t, size_t> slot_id_to_idx;
+    std::unordered_map<int64_t, size_t> mission_id_to_idx;
+
+    // Rebuild all indices from current vectors (call after loading or during sync)
+    void rebuild_indices() {
+        officer_id_to_idx.clear();
+        for (size_t i = 0; i < officers.size(); ++i) {
+            officer_id_to_idx[officers[i].officer_id] = i;
+        }
+        ship_id_to_idx.clear();
+        for (size_t i = 0; i < ships.size(); ++i) {
+            ship_id_to_idx[ships[i].ship_id] = i;
+        }
+        research_id_to_idx.clear();
+        for (size_t i = 0; i < researches.size(); ++i) {
+            research_id_to_idx[researches[i].research_id] = i;
+        }
+        building_id_to_idx.clear();
+        for (size_t i = 0; i < buildings.size(); ++i) {
+            building_id_to_idx[buildings[i].building_id] = i;
+        }
+        resource_id_to_idx.clear();
+        for (size_t i = 0; i < resources.size(); ++i) {
+            resource_id_to_idx[resources[i].resource_id] = i;
+        }
+        buff_id_to_idx.clear();
+        for (size_t i = 0; i < buffs.size(); ++i) {
+            buff_id_to_idx[buffs[i].buff_id] = i;
+        }
+        tech_id_to_idx.clear();
+        for (size_t i = 0; i < techs.size(); ++i) {
+            tech_id_to_idx[techs[i].tech_id] = i;
+        }
+        job_uuid_to_idx.clear();
+        for (size_t i = 0; i < jobs.size(); ++i) {
+            job_uuid_to_idx[jobs[i].uuid] = i;
+        }
+        event_config_id_to_idx.clear();
+        for (size_t i = 0; i < events.size(); ++i) {
+            event_config_id_to_idx[events[i].config_id] = i;
+        }
+        trait_key_to_idx.clear();
+        for (size_t i = 0; i < traits.size(); ++i) {
+            auto key = std::make_pair(traits[i].officer_id, traits[i].trait_id);
+            trait_key_to_idx[key] = i;
+        }
+        slot_id_to_idx.clear();
+        for (size_t i = 0; i < slots.size(); ++i) {
+            slot_id_to_idx[slots[i].slot_id] = i;
+        }
+        mission_id_to_idx.clear();
+        for (size_t i = 0; i < missions.size(); ++i) {
+            mission_id_to_idx[missions[i].mission_id] = i;
+        }
+    }
 };
 
 inline int player_research_level(const PlayerData& pd, int64_t research_id) {
