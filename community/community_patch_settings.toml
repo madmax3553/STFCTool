@@ -372,9 +372,11 @@ proxy = ""
 # Subgroup: Data
 # --------------
 
+away_assignments = true
 battlelogs = true
 buffs = true
 buildings = true
+haven = true
 inventory = true
 jobs = true
 missions = true
@@ -408,8 +410,14 @@ verify_ssl = true
 #
 #  <[=========================================================================================================================================]>
 
+[sync.targets.spocksclub-next]
+# Spock's Club Beta (https://next.spocks.club/syncing/#community-mod)
+# Put your live token in community_patch_settings.local.toml (gitignored) or your STFC folder
+# token = "your-next-spocksclub-token-here"
+# url = "https://next.spocks.club/sync/ingress/"
+
 [sync.targets.spocksclub]
-# Add your spocks.club sync token here
+# Classic spocks.club sync (optional)
 # Get it from https://spocks.club/syncing
 # token = "your-token-here"
 # url = "https://spocks.club/sync/ingress/"
