@@ -14,6 +14,27 @@ using json = nlohmann::json;
 
 namespace stfc {
 
+// Null- and type-safe JSON field extractors (prevents nlohmann::json::value() throws on null)
+template <typename T>
+static T jval(const json& obj, const char* key, T fallback) {
+    if (!obj.is_object()) return fallback;
+    auto it = obj.find(key);
+    if (it == obj.end() || it->is_null()) return fallback;
+    try {
+        return it->get<T>();
+    } catch (...) {
+        return fallback;
+    }
+}
+
+static std::string jstr(const json& obj, const char* key, const char* fallback = "") {
+    if (!obj.is_object()) return fallback;
+    auto it = obj.find(key);
+    if (it == obj.end() || it->is_null()) return fallback;
+    if (it->is_string()) return it->get<std::string>();
+    return fallback;
+}
+
 // ───────────────────────────────────────────────────────────────────────────
 // Schema Validation Functions (DATA INTEGRITY FIX)
 // ───────────────────────────────────────────────────────────────────────────
@@ -37,8 +58,8 @@ static std::vector<ValidationError> validate_research(const json& elem) {
             if (level < 0) {
                 errors.push_back({"level", "Research level cannot be negative"});
             }
-            if (level > 25) {
-                errors.push_back({"level", "Research level exceeds maximum (25)"});
+            if (level > 100) {
+                errors.push_back({"level", "Research level exceeds maximum (100)"});
             }
         } catch (...) {
             errors.push_back({"level", "Invalid level value"});
@@ -59,8 +80,8 @@ static std::vector<ValidationError> validate_officer(const json& elem) {
     if (elem.contains("level")) {
         try {
             int level = elem["level"].get<int>();
-            if (level < 1 || level > 120) {
-                errors.push_back({"level", "Officer level out of range (1-120)"});
+            if (level < 0 || level > 200) {
+                errors.push_back({"level", "Officer level out of range (0-200)"});
             }
         } catch (...) {
             errors.push_back({"level", "Invalid level value"});
@@ -70,8 +91,8 @@ static std::vector<ValidationError> validate_officer(const json& elem) {
     if (elem.contains("rank")) {
         try {
             int rank = elem["rank"].get<int>();
-            if (rank < 0 || rank > 6) {
-                errors.push_back({"rank", "Officer rank out of range (0-6)"});
+            if (rank < 0 || rank > 30) {
+                errors.push_back({"rank", "Officer rank out of range (0-30)"});
             }
         } catch (...) {
             errors.push_back({"rank", "Invalid rank value"});
@@ -241,6 +262,7 @@ void IngressServer::run_server() {
         // The mod sends a bare JSON array: [{type:"officer",...}, ...]
         // Group elements by type and process
         std::map<std::string, int> type_counts;
+        std::vector<std::pair<std::string, std::string>> deferred_errors;
 
         auto process_array = [&](const json& arr) {
             const auto received_at = std::chrono::system_clock::now();
@@ -283,10 +305,11 @@ void IngressServer::run_server() {
                      for (const auto& err : validation_errors) {
                          error_msg += err.field + "=" + err.message + "; ";
                      }
-                     add_sync_event(etype + "_validation_error", 1, false, error_msg);
+                     deferred_errors.emplace_back(etype + "_validation_error", error_msg);
                      continue;
                  }
 
+                 try {
                  if (etype == "officer") {
                     PlayerOfficer po;
                     po.officer_id = elem.value("oid", (int64_t)0);
@@ -508,65 +531,63 @@ void IngressServer::run_server() {
 
                 } else if (etype == "platform_event") {
                     PlayerEvent pe;
-                    pe.config_id = elem.value("config_id", "");
-                    pe.source = elem.value("source", "");
-                    pe.event_type = elem.value("event_type", "");
-                    pe.category = static_cast<EventCategory>(elem.value("category", 0));
-                    pe.placement_type = elem.value("placement_type", 0);
-                    pe.group_name = elem.value("group_name", "");
-                    pe.category_group_id = elem.value("category_group_id", "");
+                    pe.config_id = jstr(elem, "config_id");
+                    pe.source = jstr(elem, "source");
+                    pe.event_type = jstr(elem, "event_type");
+                    pe.category = static_cast<EventCategory>(jval<int>(elem, "category", 0));
+                    pe.placement_type = jval<int>(elem, "placement_type", 0);
+                    pe.group_name = jstr(elem, "group_name");
+                    pe.category_group_id = jstr(elem, "category_group_id");
 
                     if (elem.contains("schedule") && elem["schedule"].is_object()) {
                         auto& s = elem["schedule"];
-                        pe.schedule.announce = s.value("announce", (int64_t)0);
-                        pe.schedule.start = s.value("start", (int64_t)0);
-                        pe.schedule.display = s.value("display", (int64_t)0);
-                        pe.schedule.delay = s.value("delay", (int64_t)0);
-                        pe.schedule.end = s.value("end", (int64_t)0);
-                        pe.schedule.next_start = s.value("next_start", (int64_t)0);
-                        pe.schedule.round_number = s.value("round_number", 0);
-                        if (s.contains("term") && s["term"].is_string()) {
-                            pe.schedule.term = s["term"].get<std::string>();
-                        }
+                        pe.schedule.announce = jval<int64_t>(s, "announce", 0);
+                        pe.schedule.start = jval<int64_t>(s, "start", 0);
+                        pe.schedule.display = jval<int64_t>(s, "display", 0);
+                        pe.schedule.delay = jval<int64_t>(s, "delay", 0);
+                        pe.schedule.end = jval<int64_t>(s, "end", 0);
+                        pe.schedule.next_start = jval<int64_t>(s, "next_start", 0);
+                        pe.schedule.round_number = jval<int>(s, "round_number", 0);
+                        pe.schedule.term = jstr(s, "term");
                     }
 
                     if (elem.contains("ranking") && elem["ranking"].is_object()) {
                         auto& r = elem["ranking"];
-                        pe.ranking.id = r.value("id", "");
-                        pe.ranking.position = r.value("position", 0);
-                        pe.ranking.rank = r.value("rank", 0);
-                        pe.ranking.score = r.value("score", 0.0);
-                        pe.ranking.delta = r.value("delta", 0);
-                        pe.ranking.relative_position = r.value("relative_position", 0);
+                        pe.ranking.id = jstr(r, "id");
+                        pe.ranking.position = jval<int>(r, "position", 0);
+                        pe.ranking.rank = jval<int>(r, "rank", 0);
+                        pe.ranking.score = jval<double>(r, "score", 0.0);
+                        pe.ranking.delta = jval<int>(r, "delta", 0);
+                        pe.ranking.relative_position = jval<int>(r, "relative_position", 0);
                     }
 
                     if (elem.contains("entry_data") && elem["entry_data"].is_object()) {
                         auto& e = elem["entry_data"];
-                        pe.entry_data.is_registered = e.value("is_registered", false);
-                        pe.entry_data.can_claim = e.value("can_claim", false);
-                        pe.entry_data.last_claimed_reward_index = e.value("last_claimed_reward_index", -1);
-                        pe.entry_data.join_forbidden = e.value("join_forbidden", 0);
+                        pe.entry_data.is_registered = jval<bool>(e, "is_registered", false);
+                        pe.entry_data.can_claim = jval<bool>(e, "can_claim", false);
+                        pe.entry_data.last_claimed_reward_index = jval<int>(e, "last_claimed_reward_index", -1);
+                        pe.entry_data.join_forbidden = jval<int>(e, "join_forbidden", 0);
                     }
 
                     if (elem.contains("metadata") && elem["metadata"].is_object()) {
                         auto& m = elem["metadata"];
-                        pe.metadata.is_auto_register = m.value("is_auto_register", false);
-                        pe.metadata.auto_reward = m.value("auto_reward", false);
-                        pe.metadata.immediate_reward = m.value("immediate_reward", false);
-                        pe.metadata.is_cross_server = m.value("is_cross_server", false);
-                        pe.metadata.cta = m.value("cta", (int64_t)0);
-                        pe.metadata.priority = m.value("priority", (int64_t)0);
-                        pe.metadata.icon_asset_id = m.value("icon_asset_id", "");
-                        pe.metadata.battle_pass_link = m.value("battle_pass_link", "");
-                        pe.metadata.battle_pass_resource_id = m.value("battle_pass_resource_id", "");
-                        pe.metadata.battle_pass_type = m.value("battle_pass_type", 0);
-                        pe.metadata.meta_event_day = m.value("meta_event_day", 0);
-                        pe.metadata.meta_event_section = m.value("meta_event_section", 0);
+                        pe.metadata.is_auto_register = jval<bool>(m, "is_auto_register", false);
+                        pe.metadata.auto_reward = jval<bool>(m, "auto_reward", false);
+                        pe.metadata.immediate_reward = jval<bool>(m, "immediate_reward", false);
+                        pe.metadata.is_cross_server = jval<bool>(m, "is_cross_server", false);
+                        pe.metadata.cta = jval<int64_t>(m, "cta", 0);
+                        pe.metadata.priority = jval<int64_t>(m, "priority", 0);
+                        pe.metadata.icon_asset_id = jstr(m, "icon_asset_id");
+                        pe.metadata.battle_pass_link = jstr(m, "battle_pass_link");
+                        pe.metadata.battle_pass_resource_id = jstr(m, "battle_pass_resource_id");
+                        pe.metadata.battle_pass_type = jval<int>(m, "battle_pass_type", 0);
+                        pe.metadata.meta_event_day = jval<int>(m, "meta_event_day", 0);
+                        pe.metadata.meta_event_section = jval<int>(m, "meta_event_section", 0);
                         if (m.contains("scoring_info") && m["scoring_info"].is_array()) {
                             for (auto& info : m["scoring_info"]) {
                                 EventMetadata::ScoringInfo si;
-                                si.id = info.value("id", 0);
-                                si.icon = info.value("icon", "");
+                                si.id = jval<int>(info, "id", 0);
+                                si.icon = jstr(info, "icon");
                                 pe.metadata.scoring_info.push_back(std::move(si));
                             }
                         }
@@ -575,7 +596,7 @@ void IngressServer::run_server() {
                     if (elem.contains("segments") && elem["segments"].is_array()) {
                         for (auto& seg : elem["segments"]) {
                             EventSegment es;
-                            es.type = seg.value("type", 0);
+                            es.type = jval<int>(seg, "type", 0);
                             if (seg.contains("values") && seg["values"].is_array()) {
                                 for (auto& v : seg["values"]) {
                                     if (v.is_number()) es.values.push_back(v.get<int64_t>());
@@ -584,9 +605,9 @@ void IngressServer::run_server() {
                             if (seg.contains("rewards") && seg["rewards"].is_array()) {
                                 for (auto& rew : seg["rewards"]) {
                                     EventReward er;
-                                    er.amount = rew.value("amount", (int64_t)0);
-                                    er.type = rew.value("type", "");
-                                    er.level = rew.value("level", "");
+                                    er.amount = jval<int64_t>(rew, "amount", 0);
+                                    er.type = jstr(rew, "type");
+                                    er.level = jstr(rew, "level");
                                     if (rew.contains("position") && rew["position"].is_array()) {
                                         for (auto& p : rew["position"]) {
                                             if (p.is_number()) er.position.push_back(p.get<int64_t>());
@@ -609,6 +630,9 @@ void IngressServer::run_server() {
                     }
                 }
                 // else: unknown type, counted but not processed
+                 } catch (const std::exception& e) {
+                     deferred_errors.emplace_back(etype + "_parse_error", e.what());
+                 }
             }
 
             player_data_.last_sync = received_at;
@@ -629,6 +653,11 @@ void IngressServer::run_server() {
                 arr.push_back(j);
                 process_array(arr);
             }
+        }
+
+        // Log deferred errors (outside data_mutex_ to prevent deadlock)
+        for (const auto& [etype_err, msg] : deferred_errors) {
+            add_sync_event(etype_err, 1, false, msg);
         }
 
         // Log events per type

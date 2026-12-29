@@ -1,178 +1,68 @@
-# STFC Crew Optimizer
+# STFCTool
 
-A Python tool that analyzes your STFC officer roster and generates optimized crew recommendations for different game scenarios.
+Data-driven Mission Control TUI (C++17 / FTXUI) and automated progress audit toolkit for **Star Trek Fleet Command (STFC)**, powered by one-click **Spock’s Club (`next.spocks.club`)** JSON exports plus optional live local ingress for Events.
 
-## Features
+## Quick Workflow (One-Click Sync → TUI + `agy` Review)
 
-- **9 Scenario Optimizations:**
-  - PvP (General)
-  - PvP (Interceptor)
-  - PvP (Explorer)
-  - PvP (Battleship)
-  - PvE (General)
-  - Mission Bosses
-  - Armada
-  - Rep Grinding
-  - Loot Farming
+1. **Sync game → Spock’s Club Beta:** Configure STFC Community Mod `v2.0.0` with `[sync.targets.spocksclub-next]` (template in [community/community_patch_settings.toml](community/community_patch_settings.toml); keep your real token in gitignored `community/community_patch_settings.local.toml` or your STFC game folder).
+2. **Export snapshot (1 click):** Open `https://next.spocks.club/syncing/` → **Export Data → JSON → Download** (or **Copy to Clipboard**).
+3. **Update dashboard & launch TUI:**
+   ```bash
+   # Pull newest ~/Downloads/spocksclub-data-export_*.json -> updates dashboard.json & STFC_PROGRESS.md
+   python3 scripts/stfc_update.py
 
-- **Smart Officer Scoring:** Each officer is scored based on:
-  - Base stats (Attack, Defense, Health)
-  - Officer Ability percentages
-  - Special abilities and effects (Hull Breach, Burning, Assimilate, etc.)
-  - Whether the officer is marked as "in-use"
-  - Scenario-specific bonuses
+   # Launch redesigned 6-tab FTXUI Mission Control
+   ./build/linux/x86_64/release/stfctool
+   ```
+   Inside the TUI:
+   - **`1`–`6` / `Tab`**: Switch tabs (**Overview**, **Fleet**, **Research**, **Officers**, **Buildings & History**, **Events**)
+   - **`u`**: Auto-pull newest `~/Downloads/spocksclub-data-export_*.json` and reload live
+   - **`c`**: Import Spock’s Club JSON directly from clipboard (`wl-paste`/`xclip`) and reload live
+   - **`Space`**: Toggle selected checklist item on Overview tab
+   - **`R` (Shift+R)**: Refresh static `data/game_data/` from `api.spocks.club` and reload
+   - **`s`**: Toggle optional local ingress server on port `8270` (for live Events capture)
+   - **`j`/`k`/`h`/`l`/`g`/`G`**: Vim navigation | **`?`**: Help | **`q`**: Quit
 
-- **Output Formats:**
-  - Console output (immediate, colored)
-  - HTML report (visual, shareable)
+4. **AI Strategic Review (`agy`):**
+   Open `agy` in this workspace and say **"review my stfc"** — the workspace skill [`.agents/skills/stfc-review/SKILL.md`](.agents/skills/stfc-review/SKILL.md) automatically runs `scripts/stfc_update.py`, diffs against your previous snapshot, checks for drift against [STFC_PROGRESS.md](STFC_PROGRESS.md), and produces an ordered action plan.
 
-## Usage
-
-### Basic Usage
+## Build (C++17 / xmake)
 
 ```bash
-python3 stfc_crew_optimizer.py
+xmake f -m release
+xmake build stfctool
 ```
 
-This will:
-1. Load your officer roster from the CSV
-2. Analyze all 266 officers
-3. Generate recommendations for all 9 scenarios
-4. Display results in console
-5. Generate an HTML report
-
-### Output
-
-#### Console Output
-Shows the top 3 officers for each scenario with:
-- Officer name and level
-- Attack, Defense, Health stats
-- CM% and OA% bonuses
-- Ability preview
-- Optimization score
-
-#### HTML Report
-A visual report saved to `stfc_crew_recommendations.html` with:
-- Dark theme UI
-- Medal indicators (🥇🥈🥉)
-- Complete stats for each officer
-- All 9 scenarios
-
-## Understanding the Scores
-
-The scoring algorithm considers:
-
-### PvP (General)
-- **High Attack** multiplier (1.5x)
-- **Bonus** for control abilities (Breach, Burning, Assimilate)
-- **Bonus** if officer is marked as actively used (Y)
-
-### PvP (Interceptor)
-- **Highest Attack** multiplier (1.8x)
-- **Big bonus** for Breach effect or Interceptor-focused abilities
-- **Extra bonus** if actively used
-
-### PvP (Explorer)
-- **Balanced** (Attack 1.3x + Defense 0.5x)
-- **Bonus** for Morale effects
-- **Bonus** if marked as used
-
-### PvP (Battleship)
-- **Tanky focus** (Attack 1.2x + Defense 0.8x + Health 0.3x)
-- **Bonus** for Battleship-specific abilities
-
-### PvE (General)
-- **Balanced** with loot emphasis
-- **2.4x bonus** for officers with loot/mining/resource abilities
-
-### Mission Bosses
-- **Balanced** (Attack 1.0x + Defense 1.0x + Health 0.5x)
-- **Bonus** for penetration/accuracy abilities
-
-### Armada
-- **Burst damage** (Attack 1.3x + Health 0.3x)
-- **3x bonus** if abilities mention Armada
-- **1.5x bonus** for crit-focused abilities
-
-### Rep Grinding
-- **Resource focus** with 2.0x bonus for reputation abilities
-- **1.3x bonus** for speed/warp abilities
-- **Low attack/defense weighting**
-
-### Loot Farming
-- **Resource maximization** (2.5x bonus)
-- Favors cargo, mining, protected cargo, protected abilities
-- High defense weighting for sustained farming
-
-## Your Current Best Officers
-
-### Universal Top Tier
-- **Borg Queen** - Dominates PvP, Armada, and Mission Bosses
-- **Khan** - Strong general PvP and Armada officer
-- **Benjamin Sisko** - Great for Armada
-- **PIC Hugh** - Excellent for PvE and Loot farming
-
-### Scenario-Specific Stars
-- **Gorkon** - Best for PvP Interceptor (2nd slot)
-- **Five Of Eleven** - Best for Mission Bosses defense
-- **Mavery** - Great for Mining/PvE
-- **Ghrush** - Top for Rep Grinding and Loot
-
-## Comparing to Your Loss
-
-You lost with:
-- Mirror Picard (36,568 ATK)
-- Mirror Ezri (9,852 ATK)
-- Mirror Troi (9,852 ATK)
-
-Opponent had:
-- Gul Dukat (41,138 ATK) - **+12.5% attack**
-- Andy Billups (8,813 ATK)
-- Garak (9,094 ATK)
-
-**Recommendation:** Switch to recommended PvP crew instead of Mirror officers. Your mirror officers are PvE-focused but weak for player combat.
-
-## Tips
-
-1. **Always Update CSV** - Re-export your roster from STFC when you level/unlock new officers
-2. **Check Officer Effects** - Look at the "Abilities" column for synergies
-3. **Use Scenario Reports** - Different scenarios have completely different optimal crews
-4. **Monitor Updates** - STFC balance changes may shift recommendations
-5. **Build Context** - Some officers work better on specific ship types
-
-## File Structure
-
-```
-stfc_crew_optimizer.py          # Main optimizer script
-stfc_crew_recommendations.html  # Generated visual report
-STFC_CREW_OPTIMIZER_README.md   # This file
-Copy of 1.8.M84...Roster.csv    # Your officer roster (CSV input)
+Optional standalone headless ingress listener (port `8270`):
+```bash
+xmake build ingress
+./build/linux/x86_64/release/ingress
 ```
 
-## Requirements
+## CLI Shortcuts
 
-- Python 3.6+
-- CSV file with your STFC officer roster
+```bash
+# Auto-ingest newest Downloads export (or re-evaluate existing spocks_export.json)
+python3 scripts/stfc_update.py
 
-No external dependencies!
+# Import from Wayland/X11 clipboard
+python3 scripts/stfc_update.py --clipboard
 
-## FAQ
+# Refresh static game definitions from api.spocks.club
+python3 scripts/stfc_update.py --refresh-game-data
 
-**Q: How often should I update this?**
-A: Every time you level officers or unlock new ones. Re-export your roster from STFC and re-run the tool.
+# Import a specific JSON file via stfctool CLI
+./build/linux/x86_64/release/stfctool import ~/Downloads/spocksclub-data-export_latest.json
 
-**Q: Why is Officer X scoring low for PvP?**
-A: They likely lack attack stats or control abilities (Breach, Burning, Assimilate). PvP favors burst damage and CC.
+# Print compact non-interactive dashboard summary
+./build/linux/x86_64/release/stfctool --dump-dashboard
+```
 
-**Q: Can I modify the scoring?**
-A: Yes! Edit the `score_officer()` method in the Python script to adjust multipliers for your preferences.
+## Key Files
 
-**Q: What if I disagree with the rankings?**
-A: The tool provides suggestions. Factor in:
-- Your ship type
-- Your opponent's build
-- Officer synergies not shown in raw stats
-- Personal playstyle
-
-**Q: Should I follow these exactly?**
-A: Use as a guide, but meta changes and personal preference matter. Test recommended crews before committing.
+- [scripts/stfc_update.py](scripts/stfc_update.py) — Zero-dependency Python audit, snapshot archiver, diff engine, and `dashboard.json` / `STFC_PROGRESS.md` generator
+- [STFC_PROGRESS.md](STFC_PROGRESS.md) — Living Ops progression checklist and Snapshot History table
+- [.agents/skills/stfc-review/SKILL.md](.agents/skills/stfc-review/SKILL.md) — Antigravity (`agy`) workspace skill for automated STFC account reviews
+- [src/main.cpp](src/main.cpp) & `src/tui/tab_*.h` — Redesigned 6-tab FTXUI TUI
+- [src/data/ingress_server.cpp](src/data/ingress_server.cpp) — Null-safe local Community Mod ingress server (port `8270`)
+- [community/community_patch_settings.toml](community/community_patch_settings.toml) — STFC Community Mod `v2.0.0` sync template (no secrets)
