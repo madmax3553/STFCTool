@@ -1,0 +1,74 @@
+{
+  "type": "object",
+  "properties": {
+    "headline": {
+      "type": "string",
+      "description": "One-line strategic verdict (<= 110 chars) summarizing Ops posture, main bottleneck, and top priority."
+    },
+    "progress_summary": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "2 to 4 concise bullets highlighting verified progress since the prior snapshot/strategy."
+    },
+    "drift_alerts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "0 to 4 concise alerts flagging drift from strategy (sitting FC SP, 6* Ore spend risk, mining gaps, ready promotions). Empty array if none."
+    },
+    "lanes": {
+      "type": "object",
+      "properties": {
+        "active": {
+          "type": "string",
+          "description": "Primary active push lane (<= 110 chars)."
+        },
+        "fallback": {
+          "type": "string",
+          "description": "Secondary/fallback lane when active lane is gated (<= 110 chars)."
+        },
+        "passive": {
+          "type": "string",
+          "description": "Daily/passive background maintenance lane (<= 110 chars)."
+        },
+        "avoid": {
+          "type": "string",
+          "description": "What NOT to spend materials/resources on right now (<= 110 chars)."
+        }
+      },
+      "required": ["active", "fallback", "passive", "avoid"]
+    },
+    "actions": {
+      "type": "array",
+      "description": "5 to 8 ordered, concrete, number-grounded next actions.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "priority": {
+            "type": "integer"
+          },
+          "title": {
+            "type": "string",
+            "description": "Concise imperative action title (<= 75 chars)."
+          },
+          "detail": {
+            "type": "string",
+            "description": "Exact numbers, timing (e.g. SLB), and rationale (<= 150 chars)."
+          },
+          "category": {
+            "type": "string",
+            "enum": ["ops", "fleet", "research", "officers", "buildings", "mining", "events", "tech"]
+          }
+        },
+        "required": ["id", "priority", "title", "detail", "category"]
+      }
+    }
+  },
+  "required": ["headline", "progress_summary", "drift_alerts", "lanes", "actions"]
+}

@@ -129,6 +129,41 @@ struct DashHistoryRow {
     double std_speedups_d = 0.0;
 };
 
+struct AiAction {
+    std::string id;
+    int priority = 0;
+    std::string title;
+    std::string detail;
+    std::string category;
+};
+
+struct AiQaEntry {
+    std::string timestamp;
+    std::string question;
+    std::string answer;
+    std::vector<std::string> bullets;
+    double duration_seconds = 0.0;
+};
+
+struct AiStrategy {
+    bool loaded = false;
+    bool has_strategy = false;
+    std::string generated_at;
+    std::string synced_at;
+    int ops_level = 0;
+    int target_ops = 0;
+    double duration_seconds = 0.0;
+    std::string headline;
+    std::vector<std::string> progress_summary;
+    std::vector<std::string> drift_alerts;
+    std::string lane_active;
+    std::string lane_fallback;
+    std::string lane_passive;
+    std::string lane_avoid;
+    std::vector<AiAction> actions;
+    std::vector<AiQaEntry> qa_history;
+};
+
 struct DashboardModel {
     bool loaded = false;
 
@@ -483,6 +518,78 @@ inline DashboardModel load_dashboard_model(const std::string& path = "data/playe
 
     m.loaded = true;
     return m;
+}
+
+inline AiStrategy load_ai_strategy(const std::string& path = "data/player_data/ai_strategy.json") {
+    using namespace detail;
+    AiStrategy s;
+    std::ifstream f(path);
+    if (!f) return s;
+
+    nlohmann::json root;
+    try {
+        f >> root;
+    } catch (...) {
+        return s;
+    }
+    if (!root.is_object()) return s;
+
+    s.generated_at = djstr(root, "generated_at");
+    s.synced_at = djstr(root, "synced_at");
+    s.ops_level = djval<int>(root, "ops_level", 0);
+    s.target_ops = djval<int>(root, "target_ops", 0);
+    s.duration_seconds = djval<double>(root, "duration_seconds", 0.0);
+    s.headline = djstr(root, "headline");
+
+    if (root.contains("progress_summary") && root["progress_summary"].is_array()) {
+        for (const auto& item : root["progress_summary"]) {
+            if (item.is_string()) s.progress_summary.push_back(item.get<std::string>());
+        }
+    }
+    if (root.contains("drift_alerts") && root["drift_alerts"].is_array()) {
+        for (const auto& item : root["drift_alerts"]) {
+            if (item.is_string()) s.drift_alerts.push_back(item.get<std::string>());
+        }
+    }
+    if (root.contains("lanes") && root["lanes"].is_object()) {
+        const auto& ln = root["lanes"];
+        s.lane_active = djstr(ln, "active");
+        s.lane_fallback = djstr(ln, "fallback");
+        s.lane_passive = djstr(ln, "passive");
+        s.lane_avoid = djstr(ln, "avoid");
+    }
+    if (root.contains("actions") && root["actions"].is_array()) {
+        for (const auto& a : root["actions"]) {
+            s.actions.push_back({
+                djstr(a, "id"),
+                djval<int>(a, "priority", 0),
+                djstr(a, "title"),
+                djstr(a, "detail"),
+                djstr(a, "category"),
+            });
+        }
+    }
+    if (root.contains("qa_history") && root["qa_history"].is_array()) {
+        for (const auto& q : root["qa_history"]) {
+            AiQaEntry e;
+            e.timestamp = djstr(q, "timestamp");
+            e.question = djstr(q, "question");
+            e.answer = djstr(q, "answer");
+            e.duration_seconds = djval<double>(q, "duration_seconds", 0.0);
+            if (q.contains("bullets") && q["bullets"].is_array()) {
+                for (const auto& b : q["bullets"]) {
+                    if (b.is_string()) e.bullets.push_back(b.get<std::string>());
+                }
+            }
+            if (!e.question.empty() || !e.answer.empty()) {
+                s.qa_history.push_back(std::move(e));
+            }
+        }
+    }
+
+    s.has_strategy = !s.headline.empty() || !s.actions.empty();
+    s.loaded = s.has_strategy || !s.qa_history.empty();
+    return s;
 }
 
 } // namespace stfc

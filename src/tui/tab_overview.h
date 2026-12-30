@@ -27,7 +27,7 @@ inline std::string fmt_days_d(double d) {
     return buf;
 }
 
-inline Element render_overview_tab(const DashboardModel& dm, OverviewTabState& st) {
+inline Element render_overview_tab(const DashboardModel& dm, const AiStrategy& ai, OverviewTabState& st) {
     if (!dm.loaded) {
         return ui::panel("Overview — No Snapshot Loaded", {
             text("  Press [u] to pull newest Spock's Club export from ~/Downloads") | color(Color::Yellow),
@@ -115,12 +115,39 @@ inline Element render_overview_tab(const DashboardModel& dm, OverviewTabState& s
         });
     }
 
+    // Compact agy strategy brief
+    Elements ai_strip;
+    if (ai.has_strategy) {
+        bool stale = !dm.synced_at.empty() && ai.synced_at != dm.synced_at;
+        ai_strip.push_back(hbox({
+            text("  [agy] ") | bold | color(Color::Magenta),
+            text(ui::trunc(ai.headline, 95)) | color(Color::Yellow) | flex,
+            text(stale ? " [STALE: press a] " : " [6:Advisor] ") | (stale ? color(Color::Yellow) : dim),
+        }));
+        if (!ai.drift_alerts.empty()) {
+            std::string extra = ai.drift_alerts.size() > 1
+                ? " (+" + std::to_string(ai.drift_alerts.size() - 1) + " more)"
+                : "";
+            ai_strip.push_back(hbox({
+                text("  Drift: ") | bold | color(Color::Red),
+                text(ui::trunc(ai.drift_alerts[0], 92) + extra) | color(Color::Yellow),
+            }));
+        }
+    } else {
+        ai_strip.push_back(hbox({
+            text("  [agy] ") | bold | color(Color::Magenta),
+            text("Press [a] for live AI strategy review or [/] to ask a question") | dim,
+        }));
+    }
+
     return vbox({
         header,
         separator(),
         ui::panel("Ops " + std::to_string(dm.target_ops) + " Readiness (Base " + fmt_days_d(dm.base_build_days) + ")", std::move(ops_rows)),
         separator(),
         speedups_line,
+        separator(),
+        vbox(std::move(ai_strip)),
         separator(),
         ui::panel("Do-This-First Checklist (" + std::to_string(done_count) + "/" + std::to_string(n) + ")  [Space: toggle]", std::move(ck_rows)) | flex,
         separator(),
